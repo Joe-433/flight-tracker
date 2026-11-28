@@ -3478,7 +3478,7 @@
   },
   "last_data": "2026-11-28T22:04:16.732742+00:00",
   "last_report": "2026-11-23T14:04:15.017539+00:00",
-  "last_run": "2026-11-28T22:04:16.732742+00:00",
+  "last_run": "2026-11-28T22:45:56.048730+00:00",
   "latest": {
     "2026-12-11|2026-12-16|ONT|1": {
       "airlines": [
@@ -3646,23 +3646,6 @@
       "seen": "2026-11-28T21:33:44.253654+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTIoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjYtMTItMTcoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-12|2026-12-17|LGB|1": {
-      "airlines": [
-        "Alaska"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "20:59",
-      "dep_airport": "JFK",
-      "dep_time": "13:00",
-      "flight_no": "AS 23 / 1310",
-      "grid_at": 666.0,
-      "out_date": "2026-12-12",
-      "price": 1065.0,
-      "ret_date": "2026-12-17",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTIoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjYtMTItMTcoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2026-12-12|2026-12-17|ONT|1": {
       "airlines": [
@@ -4260,23 +4243,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTUoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjYtMTItMjAoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2026-12-15|2026-12-21|LGB|1": {
-      "airlines": [
-        "Delta"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "16:15",
-      "dep_airport": "JFK",
-      "dep_time": "09:20",
-      "flight_no": "DL 917 / 3793",
-      "grid_at": 537.0,
-      "out_date": "2026-12-15",
-      "price": 855.0,
-      "ret_date": "2026-12-21",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTUoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjYtMTItMjEoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2026-12-15|2026-12-21|ONT|1": {
       "airlines": [
         "American"
@@ -4292,40 +4258,6 @@
       "seen": "2026-11-28T16:34:18.622535+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTUoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjYtMTItMjEoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-15|2026-12-22|LAX|0": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "LAX",
-      "arr_time": "18:16",
-      "dep_airport": "JFK",
-      "dep_time": "14:59",
-      "flight_no": "AA 341",
-      "grid_at": 497.0,
-      "out_date": "2026-12-15",
-      "price": 454.0,
-      "ret_date": "2026-12-22",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 0,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTUoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjYtMTItMjIoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-15|2026-12-22|LAX|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "LAX",
-      "arr_time": "15:22",
-      "dep_airport": "LGA",
-      "dep_time": "10:00",
-      "flight_no": "UA 4779 / 1363",
-      "grid_at": 388.0,
-      "out_date": "2026-12-15",
-      "price": 397.0,
-      "ret_date": "2026-12-22",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTUoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjYtMTItMjIoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2026-12-15|2026-12-22|LGB|1": {
       "airlines": [
@@ -4875,23 +4807,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTkoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjYtMTItMjUoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2026-12-19|2026-12-26|BUR|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "BUR",
-      "arr_time": "21:30",
-      "dep_airport": "LGA",
-      "dep_time": "13:20",
-      "flight_no": "WN 2556 / 2707",
-      "grid_at": 718.0,
-      "out_date": "2026-12-19",
-      "price": 718.0,
-      "ret_date": "2026-12-26",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMTkoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjYtMTItMjYoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2026-12-19|2026-12-26|LAX|0": {
       "airlines": [
         "JetBlue"
@@ -4958,23 +4873,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjAoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjYtMTItMjYoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2026-12-20|2026-12-26|ONT|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "13:55",
-      "dep_airport": "LGA",
-      "dep_time": "07:00",
-      "flight_no": "WN 2562 / 1738",
-      "grid_at": 857.0,
-      "out_date": "2026-12-20",
-      "price": 886.0,
-      "ret_date": "2026-12-26",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjAoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjYtMTItMjYoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2026-12-21|2026-12-26|LGB|1": {
       "airlines": [
         "Southwest"
@@ -4991,23 +4889,6 @@
       "seen": "2026-11-28T20:34:26.692778+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjEoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjYtMTItMjYoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-21|2026-12-26|ONT|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "23:59",
-      "dep_airport": "LGA",
-      "dep_time": "06:00",
-      "flight_no": "AA 1417 / 1982",
-      "grid_at": 749.0,
-      "out_date": "2026-12-21",
-      "price": 749.0,
-      "ret_date": "2026-12-26",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjEoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjYtMTItMjYoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2026-12-21|2026-12-27|BUR|1": {
       "airlines": [
@@ -5640,22 +5521,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjUoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDEtMDEoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2026-12-25|2027-01-01|ONT|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "15:10",
-      "dep_airport": "LGA",
-      "dep_time": "07:00",
-      "flight_no": "WN 2555 / 2045",
-      "out_date": "2026-12-25",
-      "price": 702.0,
-      "ret_date": "2027-01-01",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjUoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMDEoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2026-12-25|2027-01-01|SNA|0": {
       "airlines": [
         "American"
@@ -5918,23 +5783,6 @@
       "seen": "2026-11-28T17:04:11.716718+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjcoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDEtMDEoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-27|2027-01-02|LGB|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "20:05",
-      "dep_airport": "LGA",
-      "dep_time": "11:30",
-      "flight_no": "WN 3932 / 1681",
-      "grid_at": 950.0,
-      "out_date": "2026-12-27",
-      "price": 1174.0,
-      "ret_date": "2027-01-02",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjcoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDEtMDIoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2026-12-27|2027-01-02|ONT|1": {
       "airlines": [
@@ -6513,22 +6361,6 @@
       "seen": "2026-11-28T15:34:31.094418+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMzEoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDEtMDcoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2026-12-31|2027-01-07|ONT|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "12:41",
-      "dep_airport": "JFK",
-      "dep_time": "06:30",
-      "flight_no": "AA 1487 / 3016",
-      "out_date": "2026-12-31",
-      "price": 422.0,
-      "ret_date": "2027-01-07",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMzEoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMDcoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2026-12-31|2027-01-07|SNA|0": {
       "airlines": [
@@ -9129,39 +8961,6 @@
       "seen": "2026-11-28T20:04:06.289033+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTMoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMjAoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-01-13|2027-01-20|SNA|0": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "10:51",
-      "dep_airport": "JFK",
-      "dep_time": "07:30",
-      "flight_no": "AA 3085",
-      "out_date": "2027-01-13",
-      "price": 457.0,
-      "ret_date": "2027-01-20",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 0,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTMoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDEtMjAoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-01-13|2027-01-20|SNA|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "14:50",
-      "dep_airport": "LGA",
-      "dep_time": "09:35",
-      "flight_no": "WN 1752 / 1596",
-      "grid_at": 439.0,
-      "out_date": "2027-01-13",
-      "price": 439.0,
-      "ret_date": "2027-01-20",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTMoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDEtMjAoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-01-14|2027-01-19|BUR|1": {
       "airlines": [
@@ -16274,22 +16073,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMTQoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDItMjEoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-02-15|2027-02-20|BUR|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "BUR",
-      "arr_time": "18:47",
-      "dep_airport": "JFK",
-      "dep_time": "12:00",
-      "flight_no": "AA 2829 / 3224",
-      "out_date": "2027-02-15",
-      "price": 492.0,
-      "ret_date": "2027-02-20",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMTUoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDItMjAoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-02-15|2027-02-21|LAX|0": {
       "airlines": [
         "JetBlue"
@@ -18151,23 +17934,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMjQoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDMtMDMoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-02-24|2027-03-03|LGB|1": {
-      "airlines": [
-        "Alaska"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "20:59",
-      "dep_airport": "JFK",
-      "dep_time": "13:00",
-      "flight_no": "AS 23 / 1514",
-      "grid_at": 397.0,
-      "out_date": "2027-02-24",
-      "price": 613.0,
-      "ret_date": "2027-03-03",
-      "seen": "2026-11-27T10:34:12.831327+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMjQoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDMtMDMoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-02-24|2027-03-03|ONT|1": {
       "airlines": [
         "American"
@@ -18894,22 +18660,6 @@
       "seen": "2026-11-27T16:04:14.812459+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMjcoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDMtMDYoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-02-28|2027-03-05|LGB|1": {
-      "airlines": [
-        "Alaska"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "13:47",
-      "dep_airport": "JFK",
-      "dep_time": "18:33",
-      "flight_no": "AS 17 / 717",
-      "out_date": "2027-02-28",
-      "price": 673.0,
-      "ret_date": "2027-03-05",
-      "seen": "2026-11-27T10:04:39.517323+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMjgoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDMtMDUoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-02-28|2027-03-05|ONT|1": {
       "airlines": [
@@ -28889,10 +28639,6 @@
     ],
     "2026-12-03|2026-12-08|LAX|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        256.0
-      ],
-      [
         "2026-10-30T05:03:29.590914+00:00",
         291.0
       ],
@@ -33087,10 +32833,6 @@
     ],
     "2026-12-05|2026-12-12|LAX|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        287.0
-      ],
-      [
         "2026-10-30T07:03:36.460208+00:00",
         295.0
       ],
@@ -36229,10 +35971,6 @@
     ],
     "2026-12-07|2026-12-14|LAX|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        339.0
-      ],
-      [
         "2026-10-30T03:04:07.278476+00:00",
         353.0
       ],
@@ -37573,10 +37311,6 @@
     ],
     "2026-12-08|2026-12-14|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        497.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         447.0
       ],
@@ -38258,10 +37992,6 @@
       ]
     ],
     "2026-12-08|2026-12-15|LGB|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        497.0
-      ],
       [
         "2026-10-30T22:03:48.381086+00:00",
         447.0
@@ -39643,10 +39373,6 @@
     ],
     "2026-12-09|2026-12-15|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        427.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         467.0
       ],
@@ -40288,10 +40014,6 @@
       ]
     ],
     "2026-12-09|2026-12-16|LGB|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        497.0
-      ],
       [
         "2026-10-30T22:03:48.381086+00:00",
         503.0
@@ -57935,10 +57657,6 @@
     ],
     "2026-12-19|2026-12-26|ONT|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        757.0
-      ],
-      [
         "2026-10-31T14:03:50.020884+00:00",
         755.0
       ],
@@ -60937,10 +60655,6 @@
     ],
     "2026-12-21|2026-12-27|BUR|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        700.0
-      ],
-      [
         "2026-10-30T22:33:56.516715+00:00",
         710.0
       ],
@@ -61638,10 +61352,6 @@
       ]
     ],
     "2026-12-21|2026-12-28|BUR|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        665.0
-      ],
       [
         "2026-10-30T22:03:48.381086+00:00",
         685.0
@@ -78099,10 +77809,6 @@
     ],
     "2026-12-31|2027-01-05|BUR|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        478.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         521.0
       ],
@@ -78290,10 +77996,6 @@
       ]
     ],
     "2026-12-31|2027-01-05|LAX|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        353.0
-      ],
       [
         "2026-10-30T10:33:38.846074+00:00",
         387.0
@@ -78929,10 +78631,6 @@
     ],
     "2026-12-31|2027-01-06|ONT|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        421.0
-      ],
-      [
         "2026-10-30T22:33:56.516715+00:00",
         392.0
       ],
@@ -79389,10 +79087,6 @@
     ],
     "2026-12-31|2027-01-07|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        598.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         578.0
       ],
@@ -79466,10 +79160,6 @@
       ]
     ],
     "2026-12-31|2027-01-07|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        421.0
-      ],
       [
         "2026-10-30T22:33:56.516715+00:00",
         392.0
@@ -80274,10 +79964,6 @@
       ]
     ],
     "2027-01-01|2027-01-07|BUR|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        443.0
-      ],
       [
         "2026-10-30T22:03:48.381086+00:00",
         452.0
@@ -81458,10 +81144,6 @@
       ]
     ],
     "2027-01-02|2027-01-07|BUR|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        537.0
-      ],
       [
         "2026-10-30T22:33:56.516715+00:00",
         562.0
@@ -84941,10 +84623,6 @@
     ],
     "2027-01-04|2027-01-09|LAX|0": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        418.0
-      ],
-      [
         "2026-10-30T12:33:25.270934+00:00",
         324.0
       ],
@@ -85046,10 +84724,6 @@
       ]
     ],
     "2027-01-04|2027-01-09|LAX|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        362.0
-      ],
       [
         "2026-10-30T12:33:25.270934+00:00",
         382.0
@@ -98161,10 +97835,6 @@
     ],
     "2027-01-10|2027-01-16|ONT|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        324.0
-      ],
-      [
         "2026-10-30T10:33:38.846074+00:00",
         347.0
       ],
@@ -104080,10 +103750,6 @@
       ]
     ],
     "2027-01-13|2027-01-19|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        301.0
-      ],
       [
         "2026-10-30T11:04:06.448825+00:00",
         327.0
@@ -112249,10 +111915,6 @@
     ],
     "2027-01-17|2027-01-23|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        603.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         598.0
       ],
@@ -114515,10 +114177,6 @@
     ],
     "2027-01-18|2027-01-25|BUR|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        412.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         425.0
       ],
@@ -115485,10 +115143,6 @@
     ],
     "2027-01-19|2027-01-24|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        578.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         568.0
       ],
@@ -115816,10 +115470,6 @@
       ]
     ],
     "2027-01-19|2027-01-25|BUR|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        348.0
-      ],
       [
         "2026-10-30T22:33:56.516715+00:00",
         366.0
@@ -122747,10 +122397,6 @@
     ],
     "2027-01-22|2027-01-28|ONT|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        314.0
-      ],
-      [
         "2026-10-30T04:33:24.522424+00:00",
         309.0
       ],
@@ -128933,10 +128579,6 @@
     ],
     "2027-01-25|2027-01-31|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        598.0
-      ],
-      [
         "2026-10-30T22:33:56.516715+00:00",
         588.0
       ],
@@ -129010,10 +128652,6 @@
       ]
     ],
     "2027-01-25|2027-01-31|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        324.0
-      ],
       [
         "2026-10-30T10:33:38.846074+00:00",
         337.0
@@ -130283,10 +129921,6 @@
     ],
     "2027-01-26|2027-01-31|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        578.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         568.0
       ],
@@ -131244,10 +130878,6 @@
       ]
     ],
     "2027-01-26|2027-02-02|BUR|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        317.0
-      ],
       [
         "2026-10-30T13:04:09.855155+00:00",
         365.0
@@ -143333,10 +142963,6 @@
     ],
     "2027-02-01|2027-02-07|LGB|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        598.0
-      ],
-      [
         "2026-10-31T11:04:10.126069+00:00",
         588.0
       ],
@@ -143394,10 +143020,6 @@
       ]
     ],
     "2027-02-01|2027-02-07|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        324.0
-      ],
       [
         "2026-10-30T10:33:38.846074+00:00",
         337.0
@@ -144028,10 +143650,6 @@
       ]
     ],
     "2027-02-01|2027-02-08|LGB|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        578.0
-      ],
       [
         "2026-10-30T22:33:56.516715+00:00",
         563.0
@@ -144770,10 +144388,6 @@
       ]
     ],
     "2027-02-02|2027-02-07|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        324.0
-      ],
       [
         "2026-10-30T10:33:38.846074+00:00",
         337.0
@@ -146700,10 +146314,6 @@
       ]
     ],
     "2027-02-03|2027-02-08|LGB|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        558.0
-      ],
       [
         "2026-10-30T22:03:48.381086+00:00",
         543.0
@@ -160039,10 +159649,6 @@
     ],
     "2027-02-10|2027-02-16|BUR|1": [
       [
-        "2026-10-29T22:33:42.441720+00:00",
-        366.0
-      ],
-      [
         "2026-10-30T22:03:48.381086+00:00",
         366.0
       ],
@@ -161138,10 +160744,6 @@
       ]
     ],
     "2027-02-10|2027-02-17|ONT|1": [
-      [
-        "2026-10-29T22:33:42.441720+00:00",
-        314.0
-      ],
       [
         "2026-10-30T10:33:38.846074+00:00",
         327.0
@@ -186939,8 +186541,6 @@
     }
   },
   "runs": [
-    "2026-11-26T22:04:31.995205+00:00",
-    "2026-11-26T22:34:01.551869+00:00",
     "2026-11-26T23:04:25.633701+00:00",
     "2026-11-26T23:33:50.967735+00:00",
     "2026-11-27T00:04:21.905121+00:00",
@@ -187040,7 +186640,8 @@
     "2026-11-28T20:34:26.692778+00:00",
     "2026-11-28T21:04:24.697752+00:00",
     "2026-11-28T21:33:44.253654+00:00",
-    "2026-11-28T22:04:16.732742+00:00"
+    "2026-11-28T22:04:16.732742+00:00",
+    "2026-11-28T22:45:56.048730+00:00"
   ],
   "version": 3
 }
