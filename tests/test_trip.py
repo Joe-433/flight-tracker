@@ -288,3 +288,57 @@ class Sweep(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FriendWindow(unittest.TestCase):
+    def window(self):
+        return cfg(arrive_after="2027-03-05T12:00", arrive_by="2027-03-05T17:00",
+                   return_dates=["2027-03-09", "2027-03-09"],
+                   leave_after="2027-03-09T13:00", leave_by="2027-03-09T16:30")
+
+    def test_fits_both_ends(self):
+        c = self.window()
+        self.assertTrue(trip.fits("out", [seg("JFK", "GUA", "2027-03-05T08:00", "2027-03-05T14:15")], c))
+        self.assertFalse(trip.fits("out", [seg("JFK", "GUA", "2027-03-05T06:00", "2027-03-05T11:49")], c))
+        self.assertFalse(trip.fits("out", [seg("JFK", "GUA", "2027-03-04T18:00", "2027-03-04T22:00")], c))
+        self.assertTrue(trip.fits("back", [seg("GUA", "JFK", "2027-03-09T15:40", "2027-03-10T00:10")], c))
+        self.assertFalse(trip.fits("back", [seg("GUA", "EWR", "2027-03-09T18:15", "2027-03-10T09:30")], c))
+
+    def test_target_pings_once_then_on_further_drop(self):
+        c = self.window()
+        c.trip.target_usd = 545
+        doc = doc_with(leg("out", "2027-03-05", 270, dep="08:00", arr="14:00"),
+                       leg("back", "2027-03-09", 280, dep="15:00", arr="23:00"))
+        hit = trip.target_alert(doc, c)
+        self.assertIsNone(hit)  # $550 is over $545
+        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 260.0
+        hit = trip.target_alert(doc, c)
+        self.assertEqual(hit["total"], 530)
+        doc["target_told"] = 530
+        self.assertIsNone(trip.target_alert(doc, c))
+        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 230.0
+        self.assertEqual(trip.target_alert(doc, c)["total"], 500)
+        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 300.0
+        trip.target_reset(doc, c)
+        self.assertIsNone(doc["target_told"])
+
+    def test_target_skips_hidden_city(self):
+        c = self.window()
+        c.trip.target_usd = 545
+        back = leg("back", "2027-03-09", 200, dep="15:00", arr="23:00")
+        back["hidden_city"] = True
+        doc = doc_with(leg("out", "2027-03-05", 270, dep="08:00", arr="14:00"), back)
+        self.assertIsNone(trip.target_alert(doc, c))
+
+    def test_old_roundtrips_dropped_when_window_tightens(self):
+        c = self.window()
+        doc = {"searches": {}, "roundtrips": {
+            "2027-03-04|2027-03-09|1": {"out_date": "2027-03-04", "ret_date": "2027-03-09", "price": 502.0,
+                                        "max_stops": 1, "airlines": ["Air Canada"], "back_after": None,
+                                        "segments": [seg("EWR", "GUA", "2027-03-04T06:55", "2027-03-04T22:00")]},
+            "2027-03-05|2027-03-09|1": {"out_date": "2027-03-05", "ret_date": "2027-03-09", "price": 530.0,
+                                        "max_stops": 1, "airlines": ["JetBlue"],
+                                        "back_after": "2027-03-09T13:00", "back_by": "2027-03-09T16:30",
+                                        "segments": [seg("LGA", "GUA", "2027-03-05T07:25", "2027-03-05T14:15")]},
+        }}
+        self.assertEqual([x["total"] for x in trip.ranked(doc, c)], [530.0])

@@ -254,12 +254,18 @@ def classify(segments: List[Dict[str, Any]], cfg: Config) -> Tuple[Optional[str]
 def fits(direction: str, segments: List[Dict[str, Any]], cfg: Config) -> bool:
     """Does this leg fit the trip's fixed points?"""
     t = cfg.trip
-    if direction == "out" and t.arrive_by:
+    if direction == "out":
         arr = segments[-1].get("arr")
-        return bool(arr) and arr <= t.arrive_by[:16]
-    if direction == "back" and t.leave_after:
+        if t.arrive_by and not (arr and arr <= t.arrive_by[:16]):
+            return False
+        if t.arrive_after and not (arr and arr >= t.arrive_after[:16]):
+            return False
+    if direction == "back":
         dep = segments[0].get("dep")
-        return bool(dep) and dep >= t.leave_after[:16]
+        if t.leave_after and not (dep and dep >= t.leave_after[:16]):
+            return False
+        if t.leave_by and not (dep and dep <= t.leave_by[:16]):
+            return False
     return True
 
 
@@ -416,8 +422,12 @@ class TripSource:
         back = {"date": ret_date, "from_airport": t.away, "to_airport": t.home}
         if t.arrive_by and t.arrive_by[:10] == out_date:
             out["latest_arrival_hour"] = int(t.arrive_by[11:13])
+        if t.arrive_after and t.arrive_after[:10] == out_date:
+            out["earliest_arrival_hour"] = int(t.arrive_after[11:13])
         if t.leave_after and t.leave_after[:10] == ret_date:
             back["earliest_departure_hour"] = int(t.leave_after[11:13])
+        if t.leave_by and t.leave_by[:10] == ret_date:
+            back["latest_departure_hour"] = int(t.leave_by[11:13])
         query = self._query("round-trip", [out, back], max_stops=max_stops)
         excluded = {a.strip().upper() for a in t.home_exclude}
         best = None
@@ -439,6 +449,7 @@ class TripSource:
                     "airlines": list(getattr(item, "airlines", []) or []),
                     "flight_no": flight_no, "segments": segments, "url": query.url(),
                     "back_after": t.leave_after[:16] if "earliest_departure_hour" in back else None,
+                    "back_by": t.leave_by[:16] if "latest_departure_hour" in back else None,
                 }
         return best
 
@@ -552,6 +563,28 @@ def legs_for(doc: Dict[str, Any], cfg: Config, direction: str, day: str,
     return sorted(best.values(), key=lambda leg: (leg["price"], leg["segments"][0].get("dep") or ""))
 
 
+def _roundtrips(doc: Dict[str, Any], cfg: Config) -> Dict[str, Dict[str, Any]]:
+    """Saved round-trip tickets that still fit the current windows.
+
+    Like legs_for, re-checked against the config, so tightening a window
+    drops tickets found under the old one before the next scan replaces them.
+    The return can't be checked directly, only by the filter it was searched
+    with (back_after / back_by).
+    """
+    t = cfg.trip
+    keep = {}
+    for key, rt in (doc.get("roundtrips") or {}).items():
+        if not fits("out", rt.get("segments") or [], cfg):
+            continue
+        ret = rt.get("ret_date") or ""
+        if t.leave_after and t.leave_after[:10] == ret and rt.get("back_after") != t.leave_after[:16]:
+            continue
+        if t.leave_by and t.leave_by[:10] == ret and rt.get("back_by") != t.leave_by[:16]:
+            continue
+        keep[key] = rt
+    return keep
+
+
 def _nights(out_date: str, ret_date: str) -> int:
     return (dt.date.fromisoformat(ret_date) - dt.date.fromisoformat(out_date)).days
 
@@ -571,7 +604,7 @@ def _pairs(cfg: Config) -> List[Tuple[str, str]]:
 
 def nonstop_combos(doc: Dict[str, Any], cfg: Config) -> List[Dict[str, Any]]:
     """Cheapest nonstop-both-ways trip per date pair, best first."""
-    roundtrips = doc.get("roundtrips") or {}
+    roundtrips = _roundtrips(doc, cfg)
     found = []
     for o, b in _pairs(cfg):
         outs, backs = legs_for(doc, cfg, "out", o, "nonstop"), legs_for(doc, cfg, "back", b, "nonstop")
@@ -588,7 +621,7 @@ def any_combos(doc: Dict[str, Any], cfg: Config) -> List[Dict[str, Any]]:
 
     Either two one-way tickets or one round-trip ticket, whichever is less.
     """
-    roundtrips = doc.get("roundtrips") or {}
+    roundtrips = _roundtrips(doc, cfg)
     found = []
     for o, b in _pairs(cfg):
         outs = [l for l in legs_for(doc, cfg, "out", o) if l["kind"] != "adventure"]
@@ -701,7 +734,7 @@ def ranked(doc: Dict[str, Any], cfg: Config) -> List[Dict[str, Any]]:
     round-trip tickets, and its day-out layover trips, so a nonstop or a
     layover adventure still places when it's close on price.
     """
-    roundtrips = doc.get("roundtrips") or {}
+    roundtrips = _roundtrips(doc, cfg)
     candidates: List[Dict[str, Any]] = []
     for o, b in _pairs(cfg):
         outs, backs = legs_for(doc, cfg, "out", o), legs_for(doc, cfg, "back", b)
@@ -924,6 +957,8 @@ def _block(n: int, combo: Dict[str, Any], hints: Dict[str, Any]) -> str:
         back_rule = "nonstop" if rt.get("max_stops") == 0 else "nonstop or 1 stop"
         if rt.get("back_after"):
             back_rule += ", after %s" % _clock(rt["back_after"])
+        if rt.get("back_by"):
+            back_rule += ", by %s" % _clock(rt["back_by"])
         return "%s Round-trip ticket %s on %s%s\n Out %s %s → %s %s · pick the return when booking (%s)" % (
             head, price, ", ".join(rt.get("airlines") or []) or "?", saving,
             segs[0]["from"], _clock(segs[0]["dep"]), segs[-1]["to"],
@@ -1039,3 +1074,35 @@ def drop_alerts(doc: Dict[str, Any], cfg: Config) -> List[Tuple[str, Dict[str, A
         if combos and before is not None and before - combos[0]["total"] >= cfg.trip.drop_alert_usd:
             alerts.append((key, combos[0], float(before)))
     return alerts
+
+
+def _hidden(combo: Dict[str, Any]) -> bool:
+    return combo["kind"] == "oneways" and any(
+        combo[side].get("hidden_city") for side in ("out", "back"))
+
+
+def target_alert(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
+    """The cheapest trip, if it's at or under `target_usd` and not yet told.
+
+    Hidden-city fares don't count (no checked bag, airline penalties). After
+    one ping, the next comes only if the price falls another drop_alert_usd;
+    doc["target_told"] is cleared (see target_reset) once it's back above.
+    """
+    target = cfg.trip.target_usd
+    if not target:
+        return None
+    best = next((c for c in ranked(doc, cfg) if not _hidden(c)), None)
+    if best is None or best["total"] > target:
+        return None
+    told = doc.get("target_told")
+    if told is not None and best["total"] > float(told) - cfg.trip.drop_alert_usd:
+        return None
+    return best
+
+
+def target_reset(doc: Dict[str, Any], cfg: Config) -> None:
+    """Forget the last target ping once the cheapest trip is above target again."""
+    target = cfg.trip.target_usd
+    best = next((c for c in ranked(doc, cfg) if not _hidden(c)), None)
+    if target and doc.get("target_told") is not None and (best is None or best["total"] > target):
+        doc["target_told"] = None

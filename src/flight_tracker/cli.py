@@ -1342,6 +1342,18 @@ def cmd_trip_apply(args: argparse.Namespace) -> int:
         wanted = {"discord"} if "discord" in names else names - {"console"}
         return any(ok for name, ok, _ in sent if name in wanted)
 
+    trip.target_reset(doc, cfg)
+    hit = trip.target_alert(doc, cfg)
+    if notifier is not None and hit is not None:
+        how = "one round-trip ticket" if hit["kind"] == "roundtrip" else "two one-way tickets"
+        body = "The cheapest trip is **%s** (%s), at or under your %s target.\n%s" % (
+            _money(hit["total"]), how, _money(cfg.trip.target_usd),
+            trip._block(0, hit, doc.get("hints") or {}))
+        sent = notifier.send(Message(title="%s flights: under %s" % (cfg.trip.name, _money(cfg.trip.target_usd)),
+                                     body=trip._fit(body), color=GREEN))
+        if delivered(sent):
+            doc["target_told"] = hit["total"]
+
     alerts = trip.drop_alerts(doc, cfg)
     due = trip.report_due(doc, cfg, now)
     sending_report = (due or args.send) and notifier is not None

@@ -169,6 +169,9 @@ class Trip:
     # Fixed points, in local time at `away`: land by / take off after.
     arrive_by: Optional[str] = None        # "YYYY-MM-DDTHH:MM"
     leave_after: Optional[str] = None
+    # Optional other ends of those windows: land no earlier / take off no later.
+    arrive_after: Optional[str] = None
+    leave_by: Optional[str] = None
     scan_every_hours: float = 6.0
     report_hour: int = 6                   # daily, in report.timezone
     per_section: int = 3
@@ -176,6 +179,9 @@ class Trip:
     shards: int = 2
     # A new low this far under the previous one pings right away.
     drop_alert_usd: float = 25.0
+    # Ping once when the cheapest trip (hidden-city fares aside) is at or
+    # under this total; again only if it falls drop_alert_usd further.
+    target_usd: Optional[float] = None
     airhint: bool = True
     # An "adventure" layover: this long, entirely inside the daytime window
     # [start, end) on one calendar day.

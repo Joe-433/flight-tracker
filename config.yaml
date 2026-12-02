@@ -147,14 +147,16 @@ trip:
   home_code: "NYC"           # the same, for Skiplagged and Skyscanner
   home_airports: [JFK, LGA, EWR]
   away: "GUA"
-  # A day of give on each end: out Thu or Fri, landing no later than Friday
-  # night; back from late Monday night (after the last full day) through
-  # Wednesday. On a price tie, the longer
-  # stay wins.
+  # Be at GUA about when the friend is (changed 2026-12-01): land Fri Mar 5
+  # between noon and 5pm (they land 3pm), and leave Tue Mar 9 between 1pm and
+  # 4:30pm (they leave 2pm). Layovers and overnight connections are fine, so
+  # Thursday departures still count if they land Friday in the window.
   outbound_dates: ["2027-03-04", "2027-03-05"]
-  arrive_by: "2027-03-05T23:30"
-  return_dates: ["2027-03-08", "2027-03-10"]
-  leave_after: "2027-03-08T21:00"
+  arrive_after: "2027-03-05T12:00"
+  arrive_by: "2027-03-05T17:00"
+  return_dates: ["2027-03-09", "2027-03-09"]
+  leave_after: "2027-03-09T13:00"
+  leave_by: "2027-03-09T16:30"
   # (2 + 3 dates) x 4 searches = 20 one-way requests a scan over 2 runners,
   # plus 2 round-trip-ticket searches (nonstop, up to 1 stop) for each of the
   # 6 date pairs, since a round-trip ticket is often well under two one-ways.
@@ -177,6 +179,9 @@ trip:
   shards: 2
   roundtrip_checks: 6        # date pairs
   drop_alert_usd: 25
+  # Ping when the cheapest trip that fits is $545 or less (asked 2026-12-01;
+  # the Fri-Tue round trip has dipped to $520-540 several times).
+  target_usd: 545
   airhint: true
   # A layover worth having: 7-15 hours, all of it between 6am and midnight.
   layover_min_hours: 7
