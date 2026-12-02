@@ -1076,9 +1076,19 @@ def drop_alerts(doc: Dict[str, Any], cfg: Config) -> List[Tuple[str, Dict[str, A
     return alerts
 
 
-def _hidden(combo: Dict[str, Any]) -> bool:
-    return combo["kind"] == "oneways" and any(
-        combo[side].get("hidden_city") for side in ("out", "back"))
+def _target_best(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
+    """Cheapest trip without a hidden-city leg: one-way pair or round trip."""
+    roundtrips = _roundtrips(doc, cfg)
+    found = []
+    for o, b in _pairs(cfg):
+        outs = [l for l in legs_for(doc, cfg, "out", o) if not l.get("hidden_city")]
+        backs = [l for l in legs_for(doc, cfg, "back", b) if not l.get("hidden_city")]
+        combo = _combo(outs[0], backs[0]) if outs and backs else None
+        for stops in (0, 1):
+            combo = _cheaper(combo, roundtrips.get("%s|%s|%d" % (o, b, stops)), o, b)
+        if combo:
+            found.append(combo)
+    return min(found, key=lambda c: (c["total"], _stops(c), -c["nights"]), default=None)
 
 
 def target_alert(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
@@ -1091,7 +1101,7 @@ def target_alert(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
     target = cfg.trip.target_usd
     if not target:
         return None
-    best = next((c for c in ranked(doc, cfg) if not _hidden(c)), None)
+    best = _target_best(doc, cfg)
     if best is None or best["total"] > target:
         return None
     told = doc.get("target_told")
@@ -1103,6 +1113,6 @@ def target_alert(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
 def target_reset(doc: Dict[str, Any], cfg: Config) -> None:
     """Forget the last target ping once the cheapest trip is above target again."""
     target = cfg.trip.target_usd
-    best = next((c for c in ranked(doc, cfg) if not _hidden(c)), None)
+    best = _target_best(doc, cfg)
     if target and doc.get("target_told") is not None and (best is None or best["total"] > target):
         doc["target_told"] = None

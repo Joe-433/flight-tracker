@@ -329,6 +329,10 @@ class FriendWindow(unittest.TestCase):
         back["hidden_city"] = True
         doc = doc_with(leg("out", "2027-03-05", 270, dep="08:00", arr="14:00"), back)
         self.assertIsNone(trip.target_alert(doc, c))
+        # A regular fare under target still counts when a hidden-city one is cheaper.
+        doc["searches"][trip.item_key("back", "2027-03-09", "any")].append(
+            leg("back", "2027-03-09", 260, dep="14:00", arr="22:00", airline="Avianca"))
+        self.assertEqual(trip.target_alert(doc, c)["total"], 530)
 
     def test_old_roundtrips_dropped_when_window_tightens(self):
         c = self.window()
