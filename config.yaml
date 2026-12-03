@@ -182,6 +182,9 @@ trip:
   # Ping when the cheapest trip that fits is $545 or less (asked 2026-12-01;
   # the Fri-Tue round trip has dipped to $520-540 several times).
   target_usd: 545
+  # Hidden-city fares count too (2026-12-02): the user flies with a personal
+  # item only, so the no-checked-bag catch doesn't apply.
+  target_hidden_city: true
   airhint: true
   # A layover worth having: 7-15 hours, all of it between 6am and midnight.
   layover_min_hours: 7

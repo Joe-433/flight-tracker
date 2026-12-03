@@ -182,6 +182,7 @@ class Trip:
     # Ping once when the cheapest trip (hidden-city fares aside) is at or
     # under this total; again only if it falls drop_alert_usd further.
     target_usd: Optional[float] = None
+    target_hidden_city: bool = False       # let hidden-city fares count toward it
     airhint: bool = True
     # An "adventure" layover: this long, entirely inside the daytime window
     # [start, end) on one calendar day.

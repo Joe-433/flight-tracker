@@ -1077,12 +1077,16 @@ def drop_alerts(doc: Dict[str, Any], cfg: Config) -> List[Tuple[str, Dict[str, A
 
 
 def _target_best(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
-    """Cheapest trip without a hidden-city leg: one-way pair or round trip."""
+    """Cheapest trip for the target: one-way pair or round trip.
+
+    Hidden-city legs count only with `target_hidden_city`.
+    """
     roundtrips = _roundtrips(doc, cfg)
+    ok = lambda l: cfg.trip.target_hidden_city or not l.get("hidden_city")
     found = []
     for o, b in _pairs(cfg):
-        outs = [l for l in legs_for(doc, cfg, "out", o) if not l.get("hidden_city")]
-        backs = [l for l in legs_for(doc, cfg, "back", b) if not l.get("hidden_city")]
+        outs = [l for l in legs_for(doc, cfg, "out", o) if ok(l)]
+        backs = [l for l in legs_for(doc, cfg, "back", b) if ok(l)]
         combo = _combo(outs[0], backs[0]) if outs and backs else None
         for stops in (0, 1):
             combo = _cheaper(combo, roundtrips.get("%s|%s|%d" % (o, b, stops)), o, b)
@@ -1094,7 +1098,7 @@ def _target_best(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
 def target_alert(doc: Dict[str, Any], cfg: Config) -> Optional[Dict[str, Any]]:
     """The cheapest trip, if it's at or under `target_usd` and not yet told.
 
-    Hidden-city fares don't count (no checked bag, airline penalties). After
+    Hidden-city fares count only with `target_hidden_city`. After
     one ping, the next comes only if the price falls another drop_alert_usd;
     doc["target_told"] is cleared (see target_reset) once it's back above.
     """

@@ -333,6 +333,8 @@ class FriendWindow(unittest.TestCase):
         doc["searches"][trip.item_key("back", "2027-03-09", "any")].append(
             leg("back", "2027-03-09", 260, dep="14:00", arr="22:00", airline="Avianca"))
         self.assertEqual(trip.target_alert(doc, c)["total"], 530)
+        c.trip.target_hidden_city = True
+        self.assertEqual(trip.target_alert(doc, c)["total"], 470)
 
     def test_old_roundtrips_dropped_when_window_tightens(self):
         c = self.window()
