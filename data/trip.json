@@ -965,10 +965,16 @@
    "any": 605.0,
    "at": "2026-12-11T12:02:24.520302+00:00",
    "top": 605.0
+  },
+  {
+   "adventure": 873.0,
+   "any": 644.0,
+   "at": "2026-12-11T13:32:23.623302+00:00",
+   "top": 644.0
   }
  ],
- "last_report": "2026-12-10T23:02:36.443147+00:00",
- "last_scan": "2026-12-11T12:02:24.520302+00:00",
+ "last_report": "2026-12-11T13:32:23.623302+00:00",
+ "last_scan": "2026-12-11T13:32:23.623302+00:00",
  "reports": [
   {
    "at": "2026-11-13T05:29:50.568903+00:00",
@@ -2259,43 +2265,60 @@
     ],
     "nonstop": []
    }
+  },
+  {
+   "at": "2026-12-11T13:32:23.623302+00:00",
+   "best": {
+    "adventure": 873.0,
+    "any": 644.0,
+    "top": 644.0
+   },
+   "top": {
+    "adventure": [
+     "$529 + $344 = $873, Fri Mar 5 \u2192 Tue Mar 9, 4 nights"
+    ],
+    "any": [
+     "$300 + $344 = $644, Fri Mar 5 \u2192 Tue Mar 9, 4 nights"
+    ],
+    "nonstop": []
+   }
   }
  ],
  "roundtrips": {
   "2027-03-05|2027-03-09|1": {
    "airlines": [
-    "COPA"
+    "United"
    ],
    "back_after": "2027-03-09T13:00",
    "back_by": "2027-03-09T16:30",
-   "flight_no": null,
+   "flight_no": "UA 1340 / 1632",
    "kind": "regular",
    "layover": {
-    "abroad": true,
-    "airport": "PTY",
-    "city": "Panama City",
-    "country": "Panama",
-    "end": "2027-03-05T15:35",
-    "minutes": 195,
+    "abroad": false,
+    "airport": "IAH",
+    "city": "Houston",
+    "country": "US",
+    "end": "2027-03-05T12:40",
+    "minutes": 108,
     "overnight": false,
-    "start": "2027-03-05T12:20"
+    "start": "2027-03-05T10:52"
    },
    "max_stops": 1,
    "out_date": "2027-03-05",
-   "price": 605.0,
+   "price": 699.0,
    "ret_date": "2027-03-09",
-   "seen": "2026-12-11T05:32:34.309511+00:00",
+   "seen": "2026-12-11T13:32:23.623302+00:00",
    "segments": [
     {
-     "arr": "2027-03-05T12:20",
-     "dep": "2027-03-05T06:46",
-     "from": "JFK",
-     "to": "PTY"
+     "arr": "2027-03-05T10:52",
+     "dep": "2027-03-05T07:38",
+     "from": "EWR",
+     "to": "IAH"
     },
     {
-     "arr": "2027-03-05T17:00",
-     "dep": "2027-03-05T15:35",
-     "from": "PTY",
+     "arr": "2027-03-05T15:35",
+     "dep": "2027-03-05T12:40",
+     "from": "IAH",
      "to": "GUA"
     }
    ],
@@ -2675,7 +2698,7 @@
      "start": "2027-03-09T16:49"
     },
     "price": 344.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:49",
@@ -2712,7 +2735,7 @@
      "start": "2027-03-09T20:05"
     },
     "price": 352.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T20:05",
@@ -2749,7 +2772,7 @@
      "start": "2027-03-09T16:30"
     },
     "price": 357.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:30",
@@ -2786,7 +2809,7 @@
      "start": "2027-03-09T16:49"
     },
     "price": 400.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:49",
@@ -2825,7 +2848,7 @@
      "start": "2027-03-09T20:05"
     },
     "price": 352.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T20:05",
@@ -2862,7 +2885,7 @@
      "start": "2027-03-09T19:50"
     },
     "price": 356.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T19:50",
@@ -2949,7 +2972,7 @@
      "start": "2027-03-09T16:49"
     },
     "price": 344.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:49",
@@ -2990,7 +3013,7 @@
      "start": "2027-03-09T16:30"
     },
     "price": 344.53,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:30",
@@ -3031,7 +3054,7 @@
      "start": "2027-03-09T20:05"
     },
     "price": 352.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T20:05",
@@ -3072,7 +3095,7 @@
      "start": "2027-03-09T20:05"
     },
     "price": 352.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T20:05",
@@ -3115,7 +3138,7 @@
      "start": "2027-03-09T16:30"
     },
     "price": 345.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:30",
@@ -3133,7 +3156,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/AV/GUA/JFK/2027-03-09/USD?price=345&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fspus%25252F1%25252F11990.12712.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32540%2525257C555%2525257C11990%2525257C2027-03-09T15%2525253A40%2525257C16086%2525257C2027-03-09T16%2525253A30%2525257C50%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32540%2525257C566%2525257C16086%2525257C2027-03-09T18%2525253A25%2525257C12712%2525257C2027-03-10T00%2525253A10%2525257C285%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32540%252526operators%25253D-31794%2525253B-31794%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D4073d386-2925-43eb-99c8-412a632e1cd0%252526ticket_price%25253D344.53%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D8db14e52-fdf5-4a8e-8d0e-355420d68432%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpLigtFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAR1NthDAAAAA%2525257C649416312293251376%2525257C2%25252524H4sIAAAAAAAA_-PS42IpLigtFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAR1NthDAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C-2257968569877681670%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A56%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_JFK_AV_US_spus"
+    "url": "https://book.airhint.com/book/AV/GUA/JFK/2027-03-09/USD?price=345&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fspus%25252F1%25252F11990.12712.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32540%2525257C555%2525257C11990%2525257C2027-03-09T15%2525253A40%2525257C16086%2525257C2027-03-09T16%2525253A30%2525257C50%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32540%2525257C566%2525257C16086%2525257C2027-03-09T18%2525253A25%2525257C12712%2525257C2027-03-10T00%2525253A10%2525257C285%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32540%252526operators%25253D-31794%2525253B-31794%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D622aeae8-b92b-4ca1-aa8c-9e9281ea96c4%252526ticket_price%25253D344.53%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dc9bff9a3-f1e7-4b2a-9f1b-efcee0296049%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpLigtFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAR1NthDAAAAA%2525257C649416312293251376%2525257C2%25252524H4sIAAAAAAAA_-PS42IpLigtFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAR1NthDAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C-2257968569877681670%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A56%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_JFK_AV_US_spus"
    },
    {
     "agent": "Wizfair",
@@ -3156,7 +3179,7 @@
      "start": "2027-03-09T19:08"
     },
     "price": 370.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T19:08",
@@ -3174,7 +3197,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/B6/GUA/LGA/2027-03-09/USD?price=370&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.13522.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1482%2525257C11990%2525257C2027-03-09T15%2525253A25%2525257C11560%2525257C2027-03-09T19%2525253A08%2525257C163%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C572%2525257C11560%2525257C2027-03-09T20%2525253A55%2525257C13522%2525257C2027-03-09T23%2525253A50%2525257C175%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D4073d386-2925-43eb-99c8-412a632e1cd0%252526ticket_price%25253D369.56%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D8db14e52-fdf5-4a8e-8d0e-355420d68432%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C3130025073955658183%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C8806577746603161571%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_LGA_B6_US_wfus"
+    "url": "https://book.airhint.com/book/B6/GUA/LGA/2027-03-09/USD?price=370&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.13522.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1482%2525257C11990%2525257C2027-03-09T15%2525253A25%2525257C11560%2525257C2027-03-09T19%2525253A08%2525257C163%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C572%2525257C11560%2525257C2027-03-09T20%2525253A55%2525257C13522%2525257C2027-03-09T23%2525253A50%2525257C175%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D622aeae8-b92b-4ca1-aa8c-9e9281ea96c4%252526ticket_price%25253D369.56%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dc9bff9a3-f1e7-4b2a-9f1b-efcee0296049%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C3130025073955658183%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C8806577746603161571%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_LGA_B6_US_wfus"
    },
    {
     "agent": "Wizfair",
@@ -3197,7 +3220,7 @@
      "start": "2027-03-09T16:49"
     },
     "price": 370.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T16:49",
@@ -3215,7 +3238,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/B6/GUA/LGA/2027-03-09/USD?price=370&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.13522.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1382%2525257C11990%2525257C2027-03-09T13%2525253A05%2525257C11560%2525257C2027-03-09T16%2525253A49%2525257C164%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C2972%2525257C11560%2525257C2027-03-09T18%2525253A45%2525257C13522%2525257C2027-03-09T21%2525253A40%2525257C175%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D4073d386-2925-43eb-99c8-412a632e1cd0%252526ticket_price%25253D369.56%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D8db14e52-fdf5-4a8e-8d0e-355420d68432%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C-8861522223981952165%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C3732161851353982937%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_LGA_B6_US_wfus"
+    "url": "https://book.airhint.com/book/B6/GUA/LGA/2027-03-09/USD?price=370&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.13522.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1382%2525257C11990%2525257C2027-03-09T13%2525253A05%2525257C11560%2525257C2027-03-09T16%2525253A49%2525257C164%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C2972%2525257C11560%2525257C2027-03-09T18%2525253A45%2525257C13522%2525257C2027-03-09T21%2525253A40%2525257C175%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D622aeae8-b92b-4ca1-aa8c-9e9281ea96c4%252526ticket_price%25253D369.56%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dc9bff9a3-f1e7-4b2a-9f1b-efcee0296049%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C-8861522223981952165%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C3732161851353982937%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_LGA_B6_US_wfus"
    },
    {
     "agent": "Wizfair",
@@ -3238,7 +3261,7 @@
      "start": "2027-03-09T19:08"
     },
     "price": 378.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-09T19:08",
@@ -3256,7 +3279,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/B6/GUA/JFK/2027-03-09/USD?price=378&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.12712.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1482%2525257C11990%2525257C2027-03-09T15%2525253A25%2525257C11560%2525257C2027-03-09T19%2525253A08%2525257C163%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C1902%2525257C11560%2525257C2027-03-09T20%2525253A55%2525257C12712%2525257C2027-03-09T23%2525253A52%2525257C177%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D4073d386-2925-43eb-99c8-412a632e1cd0%252526ticket_price%25253D377.79%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D8db14e52-fdf5-4a8e-8d0e-355420d68432%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C3621143823536110151%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C-6289927208396460446%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_JFK_B6_US_wfus"
+    "url": "https://book.airhint.com/book/B6/GUA/JFK/2027-03-09/USD?price=378&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fwfus%25252F1%25252F11990.12712.2027-03-09%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1482%2525257C11990%2525257C2027-03-09T15%2525253A25%2525257C11560%2525257C2027-03-09T19%2525253A08%2525257C163%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C1902%2525257C11560%2525257C2027-03-09T20%2525253A55%2525257C12712%2525257C2027-03-09T23%2525253A52%2525257C177%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D622aeae8-b92b-4ca1-aa8c-9e9281ea96c4%252526ticket_price%25253D377.79%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dc9bff9a3-f1e7-4b2a-9f1b-efcee0296049%252526q_ids%25253DH4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257C3621143823536110151%2525257C2%25252524H4sIAAAAAAAA_-PS42IpTystFuLluBarxGFpamZubGpsIsXL0aOrxGFkbmpsbmpipNDQtPcOmxGTAiMAovjNzzAAAAA%2525257CAAIBAQEAAQfrAwkIOTU2NzM1MzQIMjc1Mzc1NDIC%2525257C-6289927208396460446%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A56%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DGUA_JFK_B6_US_wfus"
    }
   ],
   "back|2027-03-10|abroad": [
@@ -5107,7 +5130,7 @@
      "start": "2027-03-05T04:06"
     },
     "price": 469.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T04:06",
@@ -5185,7 +5208,7 @@
      "start": "2027-03-05T00:19"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T00:19",
@@ -5222,7 +5245,7 @@
      "start": "2027-03-05T00:20"
     },
     "price": 330.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T00:20",
@@ -5291,93 +5314,11 @@
    {
     "agent": null,
     "airlines": [
-     "JetBlue Airways"
+     "United Airlines"
     ],
     "date": "2027-03-04",
     "direction": "out",
-    "flight_no": "B6 305 / B6 1483",
-    "hidden_city": false,
-    "kind": "regular",
-    "layover": {
-     "abroad": false,
-     "airport": "FLL",
-     "city": "Fort Lauderdale",
-     "country": "US",
-     "end": "2027-03-05T12:16",
-     "minutes": 874,
-     "overnight": true,
-     "start": "2027-03-04T21:42"
-    },
-    "price": 370.59,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
-    "segments": [
-     {
-      "arr": "2027-03-04T21:42",
-      "dep": "2027-03-04T18:30",
-      "from": "EWR",
-      "to": "FLL"
-     },
-     {
-      "arr": "2027-03-05T14:15",
-      "dep": "2027-03-05T12:16",
-      "from": "FLL",
-      "to": "GUA"
-     }
-    ],
-    "self_transfer": false,
-    "source": "Skiplagged",
-    "ticket_to": null,
-    "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-04"
-   },
-   {
-    "agent": null,
-    "airlines": [
-     "GOL Linhas Aereas"
-    ],
-    "date": "2027-03-04",
-    "direction": "out",
-    "flight_no": "G3 1032 / G3 2241",
-    "hidden_city": false,
-    "kind": "regular",
-    "layover": {
-     "abroad": false,
-     "airport": "MIA",
-     "city": "Miami",
-     "country": "US",
-     "end": "2027-03-05T10:10",
-     "minutes": 590,
-     "overnight": true,
-     "start": "2027-03-05T00:20"
-    },
-    "price": 402.9,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
-    "segments": [
-     {
-      "arr": "2027-03-05T00:20",
-      "dep": "2027-03-04T20:59",
-      "from": "JFK",
-      "to": "MIA"
-     },
-     {
-      "arr": "2027-03-05T12:16",
-      "dep": "2027-03-05T10:10",
-      "from": "MIA",
-      "to": "GUA"
-     }
-    ],
-    "self_transfer": false,
-    "source": "Skiplagged",
-    "ticket_to": null,
-    "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-04"
-   },
-   {
-    "agent": null,
-    "airlines": [
-     "Azul Linhas Aereas"
-    ],
-    "date": "2027-03-04",
-    "direction": "out",
-    "flight_no": "AD 442 / AD 1751",
+    "flight_no": "UA 442 / UA 1751",
     "hidden_city": false,
     "kind": "regular",
     "layover": {
@@ -5390,8 +5331,8 @@
      "overnight": true,
      "start": "2027-03-05T00:19"
     },
-    "price": 403.24,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "price": 319.0,
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T00:19",
@@ -5414,11 +5355,11 @@
    {
     "agent": null,
     "airlines": [
-     "Azul Linhas Aereas"
+     "United Airlines"
     ],
     "date": "2027-03-04",
     "direction": "out",
-    "flight_no": "AD 2127 / AD 1751",
+    "flight_no": "UA 2127 / UA 1751",
     "hidden_city": false,
     "kind": "regular",
     "layover": {
@@ -5431,8 +5372,8 @@
      "overnight": true,
      "start": "2027-03-04T22:05"
     },
-    "price": 403.24,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "price": 319.0,
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-04T22:05",
@@ -5453,43 +5394,83 @@
     "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-04"
    },
    {
-    "agent": "Kiwi",
+    "agent": null,
     "airlines": [
-     "JetBlue Airways",
-     "Frontier Airlines"
+     "American Airlines"
     ],
     "date": "2027-03-04",
     "direction": "out",
-    "flight_no": "B6 1083 / F9 187",
+    "flight_no": "AA 1032 / AA 2241",
     "hidden_city": false,
     "kind": "regular",
     "layover": {
      "abroad": false,
-     "airport": "MCO",
-     "city": "Orlando",
+     "airport": "MIA",
+     "city": "Miami",
      "country": "US",
-     "end": "2027-03-05T11:02",
-     "minutes": 664,
+     "end": "2027-03-05T10:10",
+     "minutes": 590,
      "overnight": true,
-     "start": "2027-03-04T23:58"
+     "start": "2027-03-05T00:20"
     },
-    "price": 475.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "price": 330.0,
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
-      "arr": "2027-03-04T23:58",
-      "dep": "2027-03-04T20:50",
+      "arr": "2027-03-05T00:20",
+      "dep": "2027-03-04T20:59",
       "from": "JFK",
-      "to": "MCO"
+      "to": "MIA"
      },
      {
-      "arr": "2027-03-05T13:12",
-      "dep": "2027-03-05T11:02",
-      "from": "MCO",
+      "arr": "2027-03-05T12:16",
+      "dep": "2027-03-05T10:10",
+      "from": "MIA",
       "to": "GUA"
      }
     ],
-    "self_transfer": true,
+    "self_transfer": false,
+    "source": "Skiplagged",
+    "ticket_to": null,
+    "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-04"
+   },
+   {
+    "agent": null,
+    "airlines": [
+     "United Airlines"
+    ],
+    "date": "2027-03-04",
+    "direction": "out",
+    "flight_no": "UA 442 / UA 1632",
+    "hidden_city": false,
+    "kind": "regular",
+    "layover": {
+     "abroad": false,
+     "airport": "IAH",
+     "city": "Houston",
+     "country": "US",
+     "end": "2027-03-05T12:40",
+     "minutes": 741,
+     "overnight": true,
+     "start": "2027-03-05T00:19"
+    },
+    "price": 342.0,
+    "seen": "2026-12-11T13:32:23.623302+00:00",
+    "segments": [
+     {
+      "arr": "2027-03-05T00:19",
+      "dep": "2027-03-04T21:15",
+      "from": "EWR",
+      "to": "IAH"
+     },
+     {
+      "arr": "2027-03-05T15:35",
+      "dep": "2027-03-05T12:40",
+      "from": "IAH",
+      "to": "GUA"
+     }
+    ],
+    "self_transfer": false,
     "source": "Skiplagged",
     "ticket_to": null,
     "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-04"
@@ -5517,7 +5498,7 @@
      "start": "2027-03-05T00:20"
     },
     "price": 412.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T00:20",
@@ -5535,7 +5516,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/G3/JFK/GUA/2027-03-04/USD?price=412&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F12712.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32269%2525257C1032%2525257C12712%2525257C2027-03-04T20%2525253A59%2525257C14074%2525257C2027-03-05T00%2525253A20%2525257C201%2525257CQLX5ABM1%2525257CQ%2525257CEconomy_Main%2525253Bflight%2525257C-32269%2525257C2241%2525257C14074%2525257C2027-03-05T10%2525253A10%2525257C11990%2525257C2027-03-05T12%2525253A16%2525257C186%2525257CQLX5ABM1%2525257CQ%2525257CEconomy_Main%252526carriers%25253D-32269%252526operators%25253D-32573%2525253B-32573%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D2d8c19b4-623b-4345-b5d5-b9b191b096a6%252526ticket_price%25253D411.90%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Ddd8e4851-43a9-48a3-b828-f6ede7f76eef%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C6094905020965569012%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-7827093095066915371%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_G3_US_ovgo"
+    "url": "https://book.airhint.com/book/G3/JFK/GUA/2027-03-04/USD?price=412&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F12712.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32269%2525257C1032%2525257C12712%2525257C2027-03-04T20%2525253A59%2525257C14074%2525257C2027-03-05T00%2525253A20%2525257C201%2525257CQLX5ABM1%2525257CQ%2525257CEconomy_Main%2525253Bflight%2525257C-32269%2525257C2241%2525257C14074%2525257C2027-03-05T10%2525253A10%2525257C11990%2525257C2027-03-05T12%2525253A16%2525257C186%2525257CQLX5ABM1%2525257CQ%2525257CEconomy_Main%252526carriers%25253D-32269%252526operators%25253D-32573%2525253B-32573%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D1578ced3-1b20-4f72-acc9-97d15272f990%252526ticket_price%25253D411.90%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0a36a840-fb67-4e10-98e8-78898239f14b%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C6094905020965569012%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-7827093095066915371%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_G3_US_ovgo"
    },
    {
     "agent": "Ovago",
@@ -5558,7 +5539,7 @@
      "start": "2027-03-04T22:20"
     },
     "price": 429.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-04T22:20",
@@ -5576,7 +5557,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/G3/JFK/GUA/2027-03-04/USD?price=429&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F12712.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32269%2525257C6138%2525257C12712%2525257C2027-03-04T18%2525253A55%2525257C14074%2525257C2027-03-04T22%2525253A20%2525257C205%2525257CSLX5ABM1%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32269%2525257C2241%2525257C14074%2525257C2027-03-05T10%2525253A10%2525257C11990%2525257C2027-03-05T12%2525253A16%2525257C186%2525257CSLX5ABM1%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32269%252526operators%25253D-32573%2525253B-32573%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D2d8c19b4-623b-4345-b5d5-b9b191b096a6%252526ticket_price%25253D428.95%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Ddd8e4851-43a9-48a3-b828-f6ede7f76eef%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C-1201554464582724607%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-802869867304849972%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_G3_US_ovgo"
+    "url": "https://book.airhint.com/book/G3/JFK/GUA/2027-03-04/USD?price=429&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F12712.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32269%2525257C6138%2525257C12712%2525257C2027-03-04T18%2525253A55%2525257C14074%2525257C2027-03-04T22%2525253A20%2525257C205%2525257CSLX5ABM1%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32269%2525257C2241%2525257C14074%2525257C2027-03-05T10%2525253A10%2525257C11990%2525257C2027-03-05T12%2525253A16%2525257C186%2525257CSLX5ABM1%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32269%252526operators%25253D-32573%2525253B-32573%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D1578ced3-1b20-4f72-acc9-97d15272f990%252526ticket_price%25253D428.95%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0a36a840-fb67-4e10-98e8-78898239f14b%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C-1201554464582724607%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-802869867304849972%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_G3_US_ovgo"
    },
    {
     "agent": "Ovago",
@@ -5599,7 +5580,7 @@
      "start": "2027-03-05T00:19"
     },
     "price": 432.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T00:19",
@@ -5617,7 +5598,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/AD/EWR/GUA/2027-03-04/USD?price=432&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F11442.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32531%2525257C442%2525257C11442%2525257C2027-03-04T21%2525253A15%2525257C12389%2525257C2027-03-05T00%2525253A19%2525257C244%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32531%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32531%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D2d8c19b4-623b-4345-b5d5-b9b191b096a6%252526ticket_price%25253D432.24%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Ddd8e4851-43a9-48a3-b828-f6ede7f76eef%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C3555497404720239485%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C2720125986015656587%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_AD_US_ovgo"
+    "url": "https://book.airhint.com/book/AD/EWR/GUA/2027-03-04/USD?price=432&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F11442.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32531%2525257C442%2525257C11442%2525257C2027-03-04T21%2525253A15%2525257C12389%2525257C2027-03-05T00%2525253A19%2525257C244%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32531%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32531%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D1578ced3-1b20-4f72-acc9-97d15272f990%252526ticket_price%25253D432.24%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0a36a840-fb67-4e10-98e8-78898239f14b%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C3555497404720239485%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C2720125986015656587%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_AD_US_ovgo"
    },
    {
     "agent": "Ovago",
@@ -5640,7 +5621,7 @@
      "start": "2027-03-04T22:05"
     },
     "price": 432.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-04T22:05",
@@ -5658,7 +5639,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/AD/EWR/GUA/2027-03-04/USD?price=432&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F11442.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32531%2525257C2127%2525257C11442%2525257C2027-03-04T18%2525253A59%2525257C12389%2525257C2027-03-04T22%2525253A05%2525257C246%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32531%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32531%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D2d8c19b4-623b-4345-b5d5-b9b191b096a6%252526ticket_price%25253D432.24%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Ddd8e4851-43a9-48a3-b828-f6ede7f76eef%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C3945073016478789478%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-4333479714206299206%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_AD_US_ovgo"
+    "url": "https://book.airhint.com/book/AD/EWR/GUA/2027-03-04/USD?price=432&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fovgo%25252F1%25252F11442.11990.2027-03-04%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32531%2525257C2127%2525257C11442%2525257C2027-03-04T18%2525253A59%2525257C12389%2525257C2027-03-04T22%2525253A05%2525257C246%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%2525253Bflight%2525257C-32531%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0DN%2525257CS%2525257CEconomy_Main%252526carriers%25253D-32531%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253D1578ced3-1b20-4f72-acc9-97d15272f990%252526ticket_price%25253D432.24%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0a36a840-fb67-4e10-98e8-78898239f14b%252526q_ids%25253DH4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257C3945073016478789478%2525257C2%25252524H4sIAAAAAAAA_-PS42LJL0vPF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotBwedEdNiMmBUYApsNxuzAAAAA%2525257CAAIBAQEAAQfrAwQIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-4333479714206299206%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A06%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_AD_US_ovgo"
    }
   ],
   "out|2027-03-05|abroad": [
@@ -5757,7 +5738,7 @@
      "start": "2027-03-05T08:26"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T08:26",
@@ -5794,7 +5775,7 @@
      "start": "2027-03-05T11:01"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T11:01",
@@ -5994,7 +5975,7 @@
      "start": "2027-03-05T09:35"
     },
     "price": 309.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T09:35",
@@ -6035,7 +6016,7 @@
      "start": "2027-03-05T08:26"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T08:26",
@@ -6076,7 +6057,7 @@
      "start": "2027-03-05T11:01"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T11:01",
@@ -6117,7 +6098,7 @@
      "start": "2027-03-05T08:26"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T08:26",
@@ -6159,7 +6140,7 @@
      "start": "2027-03-05T08:58"
     },
     "price": 399.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T08:58",
@@ -6170,48 +6151,6 @@
      {
       "arr": "2027-03-05T13:12",
       "dep": "2027-03-05T11:02",
-      "from": "MCO",
-      "to": "GUA"
-     }
-    ],
-    "self_transfer": true,
-    "source": "Skiplagged",
-    "ticket_to": null,
-    "url": "https://skiplagged.com/flights/NYC/GUA/2027-03-05"
-   },
-   {
-    "agent": null,
-    "airlines": [
-     "Frontier Airlines",
-     "Volaris Costa Rica"
-    ],
-    "date": "2027-03-05",
-    "direction": "out",
-    "flight_no": "F9 2431 / Q6 4002",
-    "hidden_city": false,
-    "kind": "regular",
-    "layover": {
-     "abroad": false,
-     "airport": "MCO",
-     "city": "Orlando",
-     "country": "US",
-     "end": "2027-03-05T11:48",
-     "minutes": 133,
-     "overnight": false,
-     "start": "2027-03-05T09:35"
-    },
-    "price": 412.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
-    "segments": [
-     {
-      "arr": "2027-03-05T09:35",
-      "dep": "2027-03-05T06:30",
-      "from": "LGA",
-      "to": "MCO"
-     },
-     {
-      "arr": "2027-03-05T13:52",
-      "dep": "2027-03-05T11:48",
       "from": "MCO",
       "to": "GUA"
      }
@@ -6243,7 +6182,7 @@
      "start": "2027-03-05T09:35"
     },
     "price": 436.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T09:35",
@@ -6267,36 +6206,36 @@
     "agent": "Kiwi",
     "airlines": [
      "JetBlue Airways",
-     "Volaris"
+     "Volaris Costa Rica"
     ],
     "date": "2027-03-05",
     "direction": "out",
-    "flight_no": "B6 751 / Y4 3930",
+    "flight_no": "B6 127 / Q6 4002",
     "hidden_city": false,
     "kind": "regular",
     "layover": {
-     "abroad": true,
-     "airport": "CUN",
-     "city": "Canc\u00fan",
-     "country": "Mexico",
-     "end": "2027-03-05T13:06",
-     "minutes": 136,
+     "abroad": false,
+     "airport": "MCO",
+     "city": "Orlando",
+     "country": "US",
+     "end": "2027-03-05T11:48",
+     "minutes": 170,
      "overnight": false,
-     "start": "2027-03-05T10:50"
+     "start": "2027-03-05T08:58"
     },
-    "price": 464.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "price": 492.0,
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
-      "arr": "2027-03-05T10:50",
-      "dep": "2027-03-05T06:30",
-      "from": "JFK",
-      "to": "CUN"
+      "arr": "2027-03-05T08:58",
+      "dep": "2027-03-05T06:00",
+      "from": "EWR",
+      "to": "MCO"
      },
      {
-      "arr": "2027-03-05T13:42",
-      "dep": "2027-03-05T13:06",
-      "from": "CUN",
+      "arr": "2027-03-05T13:52",
+      "dep": "2027-03-05T11:48",
+      "from": "MCO",
       "to": "GUA"
      }
     ],
@@ -6326,7 +6265,7 @@
      "start": "2027-03-05T06:28"
     },
     "price": 529.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T06:28",
@@ -6369,7 +6308,7 @@
      "start": "2027-03-05T09:35"
     },
     "price": 300.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T09:35",
@@ -6387,10 +6326,10 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/F9/LGA/GUA/2027-03-05/USD?price=300&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fcfus%25252F1%25252F13522.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32289%2525257C2431%2525257C13522%2525257C2027-03-05T06%2525253A30%2525257C13933%2525257C2027-03-05T09%2525253A35%2525257C185%2525257CG21IXS3%2525257CE%2525257C-%2525253Bflight%2525257C-32289%2525257C187%2525257C13933%2525257C2027-03-05T11%2525253A02%2525257C11990%2525257C2027-03-05T13%2525253A12%2525257C190%2525257CG21IXS3%2525257CE%2525257C-%252526carriers%25253D-32289%252526operators%25253D-32289%2525253B-32289%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Dd3153d4c-6183-47db-a5f5-d89d682ff484%252526ticket_price%25253D299.94%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dbe550637-741c-412b-ab6a-b03b6a330d7d%252526q_ids%25253DH4sIAAAAAAAA_-PS42JJTistFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYAPVJXOzAAAAA%2525257C-3570650157208168045%2525257C2%25252524H4sIAAAAAAAA_-PS42JJTistFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYAPVJXOzAAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-6564964419085831719%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A32%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DLGA_GUA_F9_US_cfus"
+    "url": "https://book.airhint.com/book/F9/LGA/GUA/2027-03-05/USD?price=300&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fcfus%25252F1%25252F13522.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32289%2525257C2431%2525257C13522%2525257C2027-03-05T06%2525253A30%2525257C13933%2525257C2027-03-05T09%2525253A35%2525257C185%2525257CG21IXS3%2525257CE%2525257C-%2525253Bflight%2525257C-32289%2525257C187%2525257C13933%2525257C2027-03-05T11%2525253A02%2525257C11990%2525257C2027-03-05T13%2525253A12%2525257C190%2525257CG21IXS3%2525257CE%2525257C-%252526carriers%25253D-32289%252526operators%25253D-32289%2525253B-32289%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Ddfadea4e-51a4-48d5-8f2a-23682f3a8c48%252526ticket_price%25253D299.94%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0d24b14f-1d03-4669-ba22-f3eccae2193b%252526q_ids%25253DH4sIAAAAAAAA_-PS42JJTistFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYAPVJXOzAAAAA%2525257C-3570650157208168045%2525257C2%25252524H4sIAAAAAAAA_-PS42JJTistFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYAPVJXOzAAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-6564964419085831719%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T12%2525253A01%2525253A32%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DLGA_GUA_F9_US_cfus"
    },
    {
-    "agent": "CheapOair",
+    "agent": "Expedia",
     "airlines": [
      "jetBlue"
     ],
@@ -6410,7 +6349,7 @@
      "start": "2027-03-05T11:06"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T11:06",
@@ -6428,10 +6367,10 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/B6/JFK/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fchpo%25252F1%25252F12712.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1601%2525257C12712%2525257C2027-03-05T07%2525253A55%2525257C11560%2525257C2027-03-05T11%2525253A06%2525257C191%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C1483%2525257C11560%2525257C2027-03-05T12%2525253A16%2525257C11990%2525257C2027-03-05T14%2525253A15%2525257C179%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Dd3153d4c-6183-47db-a5f5-d89d682ff484%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dbe550637-741c-412b-ab6a-b03b6a330d7d%252526q_ids%25253DH4sIAAAAAAAA_-My5mJJzijIF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYq5tBgFwA2oDIWNQAAAA%2525257C7525930453593924668%2525257C2%25252524H4sIAAAAAAAA_-My5mJJzijIF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYq5tBgFwA2oDIWNQAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-9206427242011282238%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A45%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_B6_US_chpo"
+    "url": "https://book.airhint.com/book/B6/JFK/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fxpus%25252F1%25252F12712.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C1601%2525257C12712%2525257C2027-03-05T07%2525253A55%2525257C11560%2525257C2027-03-05T11%2525253A06%2525257C191%2525257CUC4AUEY1%2525257CL%2525257CMAIN%25252BBASE%2525253Bflight%2525257C-32171%2525257C1483%2525257C11560%2525257C2027-03-05T12%2525253A16%2525257C11990%2525257C2027-03-05T14%2525253A15%2525257C179%2525257CUC4AUEY1%2525257CL%2525257CMAIN%25252BBASE%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Ddfadea4e-51a4-48d5-8f2a-23682f3a8c48%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0d24b14f-1d03-4669-ba22-f3eccae2193b%252526q_ids%25253DH4sIAAAAAAAA_-PS42KpKCgtFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYARBkP4zAAAAA%2525257C-5308008132370360223%2525257C2%25252524H4sIAAAAAAAA_-PS42KpKCgtFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYARBkP4zAAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C3188499965868311345%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A33%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DJFK_GUA_B6_US_xpus"
    },
    {
-    "agent": "CheapOair",
+    "agent": "Expedia",
     "airlines": [
      "jetBlue"
     ],
@@ -6451,7 +6390,7 @@
      "start": "2027-03-05T10:38"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T10:38",
@@ -6469,7 +6408,7 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/B6/LGA/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fchpo%25252F1%25252F13522.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C2971%2525257C13522%2525257C2027-03-05T07%2525253A25%2525257C11560%2525257C2027-03-05T10%2525253A38%2525257C193%2525257C-%2525257C-%2525257C-%2525253Bflight%2525257C-32171%2525257C1483%2525257C11560%2525257C2027-03-05T12%2525253A16%2525257C11990%2525257C2027-03-05T14%2525253A15%2525257C179%2525257C-%2525257C-%2525257C-%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Dd3153d4c-6183-47db-a5f5-d89d682ff484%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dbe550637-741c-412b-ab6a-b03b6a330d7d%252526q_ids%25253DH4sIAAAAAAAA_-My5mJJzijIF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYq5tBgFwA2oDIWNQAAAA%2525257C-4594776988310163942%2525257C2%25252524H4sIAAAAAAAA_-My5mJJzijIF-Ll6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYq5tBgFwA2oDIWNQAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-1870888300490032916%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A45%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DLGA_GUA_B6_US_chpo"
+    "url": "https://book.airhint.com/book/B6/LGA/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fxpus%25252F1%25252F13522.11990.2027-03-05%25252Fair%25252Ftrava%25252Fflights%25253Fitinerary%25253Dflight%2525257C-32171%2525257C2971%2525257C13522%2525257C2027-03-05T07%2525253A25%2525257C11560%2525257C2027-03-05T10%2525253A38%2525257C193%2525257CUC4AUEY1%2525257CL%2525257CMAIN%25252BBASE%2525253Bflight%2525257C-32171%2525257C1483%2525257C11560%2525257C2027-03-05T12%2525253A16%2525257C11990%2525257C2027-03-05T14%2525253A15%2525257C179%2525257CUC4AUEY1%2525257CL%2525257CMAIN%25252BBASE%252526carriers%25253D-32171%252526operators%25253D-32171%2525253B-32171%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Ddfadea4e-51a4-48d5-8f2a-23682f3a8c48%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0d24b14f-1d03-4669-ba22-f3eccae2193b%252526q_ids%25253DH4sIAAAAAAAA_-PS42KpKCgtFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYARBkP4zAAAAA%2525257C2907760884463920644%2525257C2%25252524H4sIAAAAAAAA_-PS42KpKCgtFuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBUYARBkP4zAAAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C-4540823670343291503%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-11T05%2525253A31%2525253A33%252526pqid%25253Dtrue%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DLGA_GUA_B6_US_xpus"
    },
    {
     "agent": "United",
@@ -6492,7 +6431,7 @@
      "start": "2027-03-05T08:26"
     },
     "price": 319.0,
-    "seen": "2026-12-11T12:02:24.520302+00:00",
+    "seen": "2026-12-11T13:32:23.623302+00:00",
     "segments": [
      {
       "arr": "2027-03-05T08:26",
@@ -6510,14 +6449,14 @@
     "self_transfer": false,
     "source": "Skyscanner",
     "ticket_to": null,
-    "url": "https://book.airhint.com/book/UA/EWR/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fuair%25252F1%25252F11442.11990.2027-03-05%25252Fair%25252Fairli%25252Fflights%25253Fitinerary%25253Dflight%2525257C-31722%2525257C492%2525257C11442%2525257C2027-03-05T05%2525253A15%2525257C12389%2525257C2027-03-05T08%2525253A26%2525257C251%2525257CSNA4A0BN%2525257CN%2525257C-%2525253Bflight%2525257C-31722%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0BN%2525257CN%2525257C-%252526carriers%25253D-31722%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Dd3153d4c-6183-47db-a5f5-d89d682ff484%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253Dbe550637-741c-412b-ab6a-b03b6a330d7d%252526q_ids%25253DH4sIAAAAAAAA_-My4mIpTcwsEuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYsptBgACigpn00AAAA%2525257C26328848559465671%2525257C2%25252524H4sIAAAAAAAA_-My4mIpTcwsEuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYsptBgACigpn00AAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C6342976166624474455%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-10T20%2525253A01%2525253A23%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_UA_US_uair"
+    "url": "https://book.airhint.com/book/UA/EWR/GUA/2027-03-05/USD?price=319&channel=web&adults=1&children=0&infants=0&cabin_class=Y&affiliate=Skyscanner&data-affiliate=https%3A%2F%2Fagw.skyscnr.com%2Fv1%2Fredirect%3FpageUrl%3Dhttps%253A%252F%252Fskyscanner.pxf.io%252Fc%252F2014450%252F1103265%252F13416%253Fu%253Dhttps%25253A%25252F%25252Fwww.skyscanner.com%25252Ftransport_deeplink%25252F4.0%25252FUS%25252Fen-GB%25252FUSD%25252Fuair%25252F1%25252F11442.11990.2027-03-05%25252Fair%25252Fairli%25252Fflights%25253Fitinerary%25253Dflight%2525257C-31722%2525257C492%2525257C11442%2525257C2027-03-05T05%2525253A15%2525257C12389%2525257C2027-03-05T08%2525253A26%2525257C251%2525257CSNA4A0BN%2525257CN%2525257C-%2525253Bflight%2525257C-31722%2525257C1751%2525257C12389%2525257C2027-03-05T09%2525253A31%2525257C11990%2525257C2027-03-05T12%2525253A26%2525257C175%2525257CSNA4A0BN%2525257CN%2525257C-%252526carriers%25253D-31722%252526operators%25253D-31722%2525253B-31722%252526passengers%25253D1%252526channel%25253Ddataapi%252526cabin_class%25253Deconomy%252526fps_session_id%25253Ddfadea4e-51a4-48d5-8f2a-23682f3a8c48%252526ticket_price%25253D319.00%252526is_npt%25253Dfalse%252526is_multipart%25253Dfalse%252526client_id%25253Dskyscanner_b2b%252526request_id%25253D0d24b14f-1d03-4669-ba22-f3eccae2193b%252526q_ids%25253DH4sIAAAAAAAA_-My4mIpTcwsEuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYsptBgACigpn00AAAA%2525257C26328848559465671%2525257C2%25252524H4sIAAAAAAAA_-My4mIpTcwsEuLl6NFV4jAyNzU2NzUxkuLluBarxGFpamZubGpsotDwbfkdNiMmBcYsptBgACigpn00AAAA%2525257CAAIBAQEAAQfrAwUIMjc1Mzc1NDIIOTU2NzM1MzQC%2525257C6342976166624474455%2525257C2%252526q_sources%25253DJACQUARD%252526commercial_filters%25253Dfalse%252526q_datetime_utc%25253D2026-12-10T20%2525253A01%2525253A23%252526pqid%25253Dfalse%252526fare_type%25253Dbase_fare%252526api_pbs%25253Dtrue%252526app_id%25253DL34pExWQ1zr7fwmxDtGADnkCeChAeui7I3jL8z2avbVBSQSumsr9MbC6DytSuJZa%26impactMediaPartnerId%3D2014450%26sharedid%3DEWR_GUA_UA_US_uair"
    }
   ]
  },
  "target_told": null,
  "told": {
   "adventure": 873.0,
-  "any": 605.0,
-  "top": 605.0
+  "any": 644.0,
+  "top": 644.0
  }
 }
