@@ -1811,7 +1811,7 @@
   },
   "last_data": "2026-12-14T11:34:27.454265+00:00",
   "last_report": "2026-12-07T14:04:40.261897+00:00",
-  "last_run": "2026-12-14T11:34:27.454265+00:00",
+  "last_run": "2026-12-14T12:16:01.297299+00:00",
   "latest": {
     "2026-12-27|2027-01-01|BUR|1": {
       "airlines": [
@@ -24219,23 +24219,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjcoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDQtMDMoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-03-28|2027-04-02|BUR|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "BUR",
-      "arr_time": "16:04",
-      "dep_airport": "JFK",
-      "dep_time": "10:00",
-      "flight_no": "AA 2646 / 4058",
-      "grid_at": 408.0,
-      "out_date": "2027-03-28",
-      "price": 448.0,
-      "ret_date": "2027-04-02",
-      "seen": "2026-12-13T00:04:41.278010+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDQtMDIoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-03-28|2027-04-02|ONT|1": {
       "airlines": [
         "American"
@@ -24286,23 +24269,6 @@
       "seen": "2026-12-13T10:33:56.355636+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDQtMDMoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-28|2027-04-03|LGB|1": {
-      "airlines": [
-        "Southwest"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "19:00",
-      "dep_airport": "LGA",
-      "dep_time": "11:00",
-      "flight_no": "WN 475 / 1585",
-      "grid_at": 507.0,
-      "out_date": "2027-03-28",
-      "price": 697.0,
-      "ret_date": "2027-04-03",
-      "seen": "2026-12-13T00:04:41.278010+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDQtMDMoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-03-28|2027-04-03|ONT|1": {
       "airlines": [
@@ -181413,7 +181379,6 @@
     }
   },
   "runs": [
-    "2026-12-12T12:04:25.187171+00:00",
     "2026-12-12T12:34:09.112387+00:00",
     "2026-12-12T13:04:27.552106+00:00",
     "2026-12-12T13:33:51.106175+00:00",
@@ -181511,7 +181476,8 @@
     "2026-12-14T10:04:31.091924+00:00",
     "2026-12-14T10:34:24.376487+00:00",
     "2026-12-14T11:04:26.566136+00:00",
-    "2026-12-14T11:34:27.454265+00:00"
+    "2026-12-14T11:34:27.454265+00:00",
+    "2026-12-14T12:16:01.297299+00:00"
   ],
   "version": 3
 }
