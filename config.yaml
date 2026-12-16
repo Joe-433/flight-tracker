@@ -139,9 +139,10 @@ trip:
   # Guatemala, March 2027 (trip.py). Friend is there Fri Mar 5 3pm - Tue Mar 9
   # 2pm; the fixed point is the Acatenango hike pickup in Antigua, Sat Mar 6
   # 7am. Searched as two one-way legs so each can be a different airline.
-  # Stops by itself at `until` (the buy-by date). To stop sooner -- e.g. once
-  # booked -- set `until` to a past time.
-  until: "2027-02-01T00:00:00-05:00"
+  # DEPRECATED 2026-12-15: flights booked, so this is off. `until` is in the
+  # past, so no Guatemala scans, reports or price pings run. The settings below
+  # are kept only as a template; set `until` to a future time to watch a trip.
+  until: "2026-12-15T00:00:00-05:00"
   name: "Guatemala"
   home: "/m/02_286"          # New York: JFK, LGA and EWR in one search
   home_code: "NYC"           # the same, for Skiplagged and Skyscanner
