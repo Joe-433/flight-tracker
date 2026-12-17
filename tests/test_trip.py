@@ -15,9 +15,9 @@ UTC = dt.timezone.utc
 def cfg(**kw):
     c = make_config(source={"jitter_seconds": [0, 0]})
     base = dict(
-        until="2027-02-01T00:00:00-05:00", name="Guatemala", home="/m/02_286", away="GUA",
-        outbound_dates=["2027-03-04", "2027-03-05"], arrive_by="2027-03-05T23:30",
-        return_dates=["2027-03-08", "2027-03-10"], leave_after="2027-03-08T16:00",
+        until="2027-02-01T00:00:00-05:00", name="Test trip", home="/m/02_286", away="LIS",
+        outbound_dates=["2027-05-04", "2027-05-05"], arrive_by="2027-05-05T23:30",
+        return_dates=["2027-05-08", "2027-05-10"], leave_after="2027-05-08T16:00",
         abroad_airports=["SAL", "YUL"],
     )
     base.update(kw)
@@ -31,7 +31,7 @@ def seg(frm, to, dep, arr):
 
 
 def leg(direction, day, price, via=None, land="10:00", leave="18:30", airline="United", dep="07:00", arr="21:00"):
-    a, b = ("JFK", "GUA") if direction == "out" else ("GUA", "JFK")
+    a, b = ("JFK", "LIS") if direction == "out" else ("LIS", "JFK")
     if via:
         segs = [seg(a, via, "%sT%s" % (day, dep), "%sT%s" % (day, land)),
                 seg(via, b, "%sT%s" % (day, leave), "%sT%s" % (day, arr))]
@@ -54,61 +54,61 @@ class Classify(unittest.TestCase):
         return trip.classify(list(segments), cfg())
 
     def test_nonstop(self):
-        self.assertEqual(self.kind(seg("EWR", "GUA", "2027-03-05T18:36", "2027-03-05T22:48"))[0], "nonstop")
+        self.assertEqual(self.kind(seg("EWR", "LIS", "2027-05-05T18:36", "2027-05-05T22:48"))[0], "nonstop")
 
     def test_long_daytime_layover_is_adventure_and_abroad(self):
-        kind, lay = self.kind(seg("JFK", "SAL", "2027-03-05T05:50", "2027-03-05T09:55"),
-                              seg("SAL", "GUA", "2027-03-05T17:40", "2027-03-05T18:25"))
+        kind, lay = self.kind(seg("JFK", "SAL", "2027-05-05T05:50", "2027-05-05T09:55"),
+                              seg("SAL", "LIS", "2027-05-05T17:40", "2027-05-05T18:25"))
         self.assertEqual(kind, "adventure")
         self.assertTrue(lay["abroad"])
         self.assertEqual(lay["minutes"], 7 * 60 + 45)
 
     def test_short_or_overnight_or_predawn_is_regular(self):
-        short = self.kind(seg("JFK", "MIA", "2027-03-05T07:51", "2027-03-05T11:11"),
-                          seg("MIA", "GUA", "2027-03-05T13:17", "2027-03-05T15:12"))
-        night = self.kind(seg("GUA", "SDQ", "2027-03-09T18:15", "2027-03-09T22:00"),
-                          seg("SDQ", "EWR", "2027-03-10T06:00", "2027-03-10T09:30"))
-        dawn = self.kind(seg("GUA", "DFW", "2027-03-09T01:22", "2027-03-09T05:03"),
-                         seg("DFW", "EWR", "2027-03-09T12:05", "2027-03-09T16:32"))
+        short = self.kind(seg("JFK", "MIA", "2027-05-05T07:51", "2027-05-05T11:11"),
+                          seg("MIA", "LIS", "2027-05-05T13:17", "2027-05-05T15:12"))
+        night = self.kind(seg("LIS", "SDQ", "2027-05-09T18:15", "2027-05-09T22:00"),
+                          seg("SDQ", "EWR", "2027-05-10T06:00", "2027-05-10T09:30"))
+        dawn = self.kind(seg("LIS", "DFW", "2027-05-09T01:22", "2027-05-09T05:03"),
+                         seg("DFW", "EWR", "2027-05-09T12:05", "2027-05-09T16:32"))
         self.assertEqual([short[0], night[0], dawn[0]], ["regular"] * 3)
         self.assertTrue(night[1]["overnight"])
 
     def test_layover_over_the_max_is_unusable(self):
-        self.assertIsNone(self.kind(seg("EWR", "GDL", "2027-03-04T06:30", "2027-03-04T11:13"),
-                                    seg("GDL", "GUA", "2027-03-05T11:58", "2027-03-05T14:07"))[0])
+        self.assertIsNone(self.kind(seg("EWR", "GDL", "2027-05-04T06:30", "2027-05-04T11:13"),
+                                    seg("GDL", "LIS", "2027-05-05T11:58", "2027-05-05T14:07"))[0])
 
     def test_airport_change_and_two_stops_unusable(self):
-        self.assertIsNone(self.kind(seg("EWR", "DCA", "2027-03-04T09:00", "2027-03-04T10:29"),
-                                    seg("IAD", "GUA", "2027-03-04T17:43", "2027-03-04T21:25"))[0])
-        self.assertIsNone(self.kind(seg("A", "B", "2027-03-04T09:00", "2027-03-04T10:00"),
-                                    seg("B", "C", "2027-03-04T11:00", "2027-03-04T12:00"),
-                                    seg("C", "D", "2027-03-04T13:00", "2027-03-04T14:00"))[0])
+        self.assertIsNone(self.kind(seg("EWR", "DCA", "2027-05-04T09:00", "2027-05-04T10:29"),
+                                    seg("IAD", "LIS", "2027-05-04T17:43", "2027-05-04T21:25"))[0])
+        self.assertIsNone(self.kind(seg("A", "B", "2027-05-04T09:00", "2027-05-04T10:00"),
+                                    seg("B", "C", "2027-05-04T11:00", "2027-05-04T12:00"),
+                                    seg("C", "D", "2027-05-04T13:00", "2027-05-04T14:00"))[0])
 
     def test_fixed_points(self):
         c = cfg()
-        late = [seg("LAX", "GUA", "2027-03-05T22:56", "2027-03-06T05:40")]
+        late = [seg("LAX", "LIS", "2027-05-05T22:56", "2027-05-06T05:40")]
         self.assertFalse(trip.fits("out", late, c))
-        self.assertTrue(trip.fits("out", [seg("EWR", "GUA", "2027-03-05T18:36", "2027-03-05T22:48")], c))
-        self.assertFalse(trip.fits("back", [seg("GUA", "EWR", "2027-03-08T09:30", "2027-03-08T22:30")], c))
-        self.assertTrue(trip.fits("back", [seg("GUA", "EWR", "2027-03-08T23:57", "2027-03-09T05:30")], c))
-        self.assertFalse(trip.fits("back", [seg("GUA", "EWR", "2027-03-08T18:50", "2027-03-08T23:59")], cfg(leave_after="2027-03-08T21:00")))
+        self.assertTrue(trip.fits("out", [seg("EWR", "LIS", "2027-05-05T18:36", "2027-05-05T22:48")], c))
+        self.assertFalse(trip.fits("back", [seg("LIS", "EWR", "2027-05-08T09:30", "2027-05-08T22:30")], c))
+        self.assertTrue(trip.fits("back", [seg("LIS", "EWR", "2027-05-08T23:57", "2027-05-09T05:30")], c))
+        self.assertFalse(trip.fits("back", [seg("LIS", "EWR", "2027-05-08T18:50", "2027-05-08T23:59")], cfg(leave_after="2027-05-08T21:00")))
 
 
 class Combos(unittest.TestCase):
     def setUp(self):
         self.doc = doc_with(
-            leg("out", "2027-03-04", 364), leg("out", "2027-03-05", 444),
-            leg("out", "2027-03-04", 280, via="MIA", land="11:11", leave="13:17"),
-            leg("out", "2027-03-04", 293, via="YUL", land="08:31", leave="17:25", airline="Air Canada"),
-            leg("out", "2027-03-05", 260, via="MIA", land="10:50", leave="18:50", airline="American"),
-            leg("back", "2027-03-09", 337, dep="23:57", arr="23:59"),
-            leg("back", "2027-03-10", 329, via="FLL", land="17:00", leave="20:00", dep="13:14", arr="23:49", airline="JetBlue"),
+            leg("out", "2027-05-04", 364), leg("out", "2027-05-05", 444),
+            leg("out", "2027-05-04", 280, via="MIA", land="11:11", leave="13:17"),
+            leg("out", "2027-05-04", 293, via="YUL", land="08:31", leave="17:25", airline="Air Canada"),
+            leg("out", "2027-05-05", 260, via="MIA", land="10:50", leave="18:50", airline="American"),
+            leg("back", "2027-05-09", 337, dep="23:57", arr="23:59"),
+            leg("back", "2027-05-10", 329, via="FLL", land="17:00", leave="20:00", dep="13:14", arr="23:49", airline="JetBlue"),
         )
 
     def test_nonstop_pairs(self):
         found = trip.nonstop_combos(self.doc, cfg())
         self.assertEqual([(c["out_date"], c["ret_date"], c["total"]) for c in found],
-                         [("2027-03-04", "2027-03-09", 701.0), ("2027-03-05", "2027-03-09", 781.0)])
+                         [("2027-05-04", "2027-05-09", 701.0), ("2027-05-05", "2027-05-09", 781.0)])
 
     def test_baseline_skips_adventure_legs(self):
         best = trip.any_combos(self.doc, cfg())[0]
@@ -123,23 +123,23 @@ class Combos(unittest.TestCase):
         self.assertEqual(only_one[0]["out"]["layover"]["airport"], "YUL")  # abroad takes the last slot
 
     def test_roundtrip_only_when_cheaper(self):
-        self.doc["roundtrips"] = {"2027-03-04|2027-03-09|0": {
-            "out_date": "2027-03-04", "ret_date": "2027-03-09", "price": 720.0, "airlines": ["United"],
-            "segments": [seg("EWR", "GUA", "2027-03-04T18:36", "2027-03-04T22:48")], "url": "u"}}
+        self.doc["roundtrips"] = {"2027-05-04|2027-05-09|0": {
+            "out_date": "2027-05-04", "ret_date": "2027-05-09", "price": 720.0, "airlines": ["United"],
+            "segments": [seg("EWR", "LIS", "2027-05-04T18:36", "2027-05-04T22:48")], "url": "u"}}
         self.assertEqual(trip.nonstop_combos(self.doc, cfg())[0]["kind"], "oneways")
-        self.doc["roundtrips"]["2027-03-04|2027-03-09|0"]["price"] = 650.0
+        self.doc["roundtrips"]["2027-05-04|2027-05-09|0"]["price"] = 650.0
         best = trip.nonstop_combos(self.doc, cfg())[0]
         self.assertEqual((best["kind"], best["total"]), ("roundtrip", 650.0))
         targets = trip.roundtrip_targets(self.doc, cfg(roundtrip_checks=6))
         self.assertEqual(len(targets), 6 * 2)
-        self.assertEqual(targets[0], ("2027-03-04", "2027-03-10", 0))
+        self.assertEqual(targets[0], ("2027-05-04", "2027-05-10", 0))
 
     def test_connecting_roundtrip_beats_one_ways_in_cheapest(self):
-        self.doc["roundtrips"] = {"2027-03-04|2027-03-09|1": {
-            "out_date": "2027-03-04", "ret_date": "2027-03-09", "price": 514.0, "max_stops": 1,
+        self.doc["roundtrips"] = {"2027-05-04|2027-05-09|1": {
+            "out_date": "2027-05-04", "ret_date": "2027-05-09", "price": 514.0, "max_stops": 1,
             "kind": "regular", "layover": None, "airlines": ["American"],
-            "segments": [seg("EWR", "DFW", "2027-03-04T06:00", "2027-03-04T09:16"),
-                         seg("DFW", "GUA", "2027-03-04T10:40", "2027-03-04T14:01")], "url": "u"}}
+            "segments": [seg("EWR", "DFW", "2027-05-04T06:00", "2027-05-04T09:16"),
+                         seg("DFW", "LIS", "2027-05-04T10:40", "2027-05-04T14:01")], "url": "u"}}
         best = trip.any_combos(self.doc, cfg())[0]
         self.assertEqual((best["kind"], best["total"], best["oneways_total"]), ("roundtrip", 514.0, 280.0 + 337.0))
         messages = trip.report(self.doc, cfg(), dt.datetime(2026, 11, 14, tzinfo=UTC))
@@ -150,7 +150,7 @@ class Combos(unittest.TestCase):
     def test_report_format(self):
         self.doc["last_scan"] = "2026-11-12T14:00:00+00:00"
         self.doc["reports"] = [{"best": {"top": 650.0}}]
-        self.doc["hints"] = {"UA|JFK|GUA|2027-03-04|364": {"suggestion": "Wait", "confidence": 66, "max_saving": "40%"}}
+        self.doc["hints"] = {"UA|JFK|LIS|2027-05-04|364": {"suggestion": "Wait", "confidence": 66, "max_saving": "40%"}}
         messages = trip.report(self.doc, cfg(), dt.datetime(2026, 11, 12, 14, 30, tzinfo=UTC))
         self.assertEqual(len(messages), 1)
         title, body, footer = messages[0]
@@ -186,19 +186,19 @@ class Combos(unittest.TestCase):
 
 class Ranking(unittest.TestCase):
     def test_round_trips_and_pairs_ranked_together_on_price(self):
-        doc = doc_with(leg("out", "2027-03-04", 280, via="MIA", land="11:11", leave="13:17"),
-                       leg("back", "2027-03-09", 337, dep="23:57", arr="23:59"))
-        rt = lambda price, stops: {"out_date": "2027-03-04", "ret_date": "2027-03-09", "price": price,
+        doc = doc_with(leg("out", "2027-05-04", 280, via="MIA", land="11:11", leave="13:17"),
+                       leg("back", "2027-05-09", 337, dep="23:57", arr="23:59"))
+        rt = lambda price, stops: {"out_date": "2027-05-04", "ret_date": "2027-05-09", "price": price,
                                    "max_stops": stops, "kind": "regular", "layover": None,
                                    "airlines": ["American"], "url": "u",
-                                   "segments": [seg("EWR", "GUA", "2027-03-04T06:00", "2027-03-04T14:01")]}
-        doc["roundtrips"] = {"2027-03-04|2027-03-09|1": rt(514.0, 1), "2027-03-04|2027-03-09|0": rt(718.0, 0)}
+                                   "segments": [seg("EWR", "LIS", "2027-05-04T06:00", "2027-05-04T14:01")]}
+        doc["roundtrips"] = {"2027-05-04|2027-05-09|1": rt(514.0, 1), "2027-05-04|2027-05-09|0": rt(718.0, 0)}
         order = [(c["kind"], c["total"]) for c in trip.ranked(doc, cfg())]
         self.assertEqual(order, [("roundtrip", 514.0), ("oneways", 617.0), ("roundtrip", 718.0)])
 
     def test_hidden_city_and_source_notes(self):
-        out = leg("out", "2027-03-04", 280)
-        back = dict(leg("back", "2027-03-09", 241, via="IAD", land="06:12", leave="09:00", dep="01:05", arr="14:24"),
+        out = leg("out", "2027-05-04", 280)
+        back = dict(leg("back", "2027-05-09", 241, via="IAD", land="06:12", leave="09:00", dep="01:05", arr="14:24"),
                     source="Skiplagged", hidden_city=True, ticket_to="ROC")
         back["segments"][-1]["to"] = "EWR"
         text = trip._leg_line(back, "Back", {})
@@ -265,19 +265,19 @@ class Sweep(unittest.TestCase):
                     self.errors.append("FlightsNotFound: none")
                     return []
                 return [leg(direction, day, 100)]
-        plan = {"shards": [[["out", "2027-03-04", q] for q in ("nonstop", "long", "abroad")]]}
+        plan = {"shards": [[["out", "2027-05-04", q] for q in ("nonstop", "long", "abroad")]]}
         result = trip.run_shard(cfg(), plan, 0, source=Flaky())
-        self.assertEqual(result["failed"], ["out|2027-03-04|long"])
-        doc = {"searches": {"out|2027-03-04|long": [leg("out", "2027-03-04", 90)],
-                            "out|2027-03-04|abroad": [leg("out", "2027-03-04", 80)]}}
+        self.assertEqual(result["failed"], ["out|2027-05-04|long"])
+        doc = {"searches": {"out|2027-05-04|long": [leg("out", "2027-05-04", 90)],
+                            "out|2027-05-04|abroad": [leg("out", "2027-05-04", 80)]}}
         self.assertEqual(trip.merge(doc, [result], dt.datetime(2026, 11, 12, tzinfo=UTC)), (2, 1))
-        self.assertEqual(doc["searches"]["out|2027-03-04|long"][0]["price"], 90.0)
-        self.assertEqual(doc["searches"]["out|2027-03-04|abroad"][0]["price"], 80.0)  # empty keeps old
+        self.assertEqual(doc["searches"]["out|2027-05-04|long"][0]["price"], 90.0)
+        self.assertEqual(doc["searches"]["out|2027-05-04|abroad"][0]["price"], 80.0)  # empty keeps old
 
     def test_same_flight_from_two_searches_counts_once(self):
-        doc = {"searches": {"out|2027-03-04|any": [leg("out", "2027-03-04", 364)],
-                            "out|2027-03-04|nonstop": [leg("out", "2027-03-04", 360)]}}
-        legs = trip.legs_for(doc, cfg(), "out", "2027-03-04")
+        doc = {"searches": {"out|2027-05-04|any": [leg("out", "2027-05-04", 364)],
+                            "out|2027-05-04|nonstop": [leg("out", "2027-05-04", 360)]}}
+        legs = trip.legs_for(doc, cfg(), "out", "2027-05-04")
         self.assertEqual([l["price"] for l in legs], [360.0])
 
     def test_airline_code(self):
@@ -290,48 +290,48 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class FriendWindow(unittest.TestCase):
+class BothEndsWindow(unittest.TestCase):
     def window(self):
-        return cfg(arrive_after="2027-03-05T12:00", arrive_by="2027-03-05T17:00",
-                   return_dates=["2027-03-09", "2027-03-09"],
-                   leave_after="2027-03-09T13:00", leave_by="2027-03-09T16:30")
+        return cfg(arrive_after="2027-05-05T12:00", arrive_by="2027-05-05T17:00",
+                   return_dates=["2027-05-09", "2027-05-09"],
+                   leave_after="2027-05-09T13:00", leave_by="2027-05-09T16:30")
 
     def test_fits_both_ends(self):
         c = self.window()
-        self.assertTrue(trip.fits("out", [seg("JFK", "GUA", "2027-03-05T08:00", "2027-03-05T14:15")], c))
-        self.assertFalse(trip.fits("out", [seg("JFK", "GUA", "2027-03-05T06:00", "2027-03-05T11:49")], c))
-        self.assertFalse(trip.fits("out", [seg("JFK", "GUA", "2027-03-04T18:00", "2027-03-04T22:00")], c))
-        self.assertTrue(trip.fits("back", [seg("GUA", "JFK", "2027-03-09T15:40", "2027-03-10T00:10")], c))
-        self.assertFalse(trip.fits("back", [seg("GUA", "EWR", "2027-03-09T18:15", "2027-03-10T09:30")], c))
+        self.assertTrue(trip.fits("out", [seg("JFK", "LIS", "2027-05-05T08:00", "2027-05-05T14:15")], c))
+        self.assertFalse(trip.fits("out", [seg("JFK", "LIS", "2027-05-05T06:00", "2027-05-05T11:49")], c))
+        self.assertFalse(trip.fits("out", [seg("JFK", "LIS", "2027-05-04T18:00", "2027-05-04T22:00")], c))
+        self.assertTrue(trip.fits("back", [seg("LIS", "JFK", "2027-05-09T15:40", "2027-05-10T00:10")], c))
+        self.assertFalse(trip.fits("back", [seg("LIS", "EWR", "2027-05-09T18:15", "2027-05-10T09:30")], c))
 
     def test_target_pings_once_then_on_further_drop(self):
         c = self.window()
         c.trip.target_usd = 545
-        doc = doc_with(leg("out", "2027-03-05", 270, dep="08:00", arr="14:00"),
-                       leg("back", "2027-03-09", 280, dep="15:00", arr="23:00"))
+        doc = doc_with(leg("out", "2027-05-05", 270, dep="08:00", arr="14:00"),
+                       leg("back", "2027-05-09", 280, dep="15:00", arr="23:00"))
         hit = trip.target_alert(doc, c)
         self.assertIsNone(hit)  # $550 is over $545
-        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 260.0
+        doc["searches"][trip.item_key("back", "2027-05-09", "any")][0]["price"] = 260.0
         hit = trip.target_alert(doc, c)
         self.assertEqual(hit["total"], 530)
         doc["target_told"] = 530
         self.assertIsNone(trip.target_alert(doc, c))
-        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 230.0
+        doc["searches"][trip.item_key("back", "2027-05-09", "any")][0]["price"] = 230.0
         self.assertEqual(trip.target_alert(doc, c)["total"], 500)
-        doc["searches"][trip.item_key("back", "2027-03-09", "any")][0]["price"] = 300.0
+        doc["searches"][trip.item_key("back", "2027-05-09", "any")][0]["price"] = 300.0
         trip.target_reset(doc, c)
         self.assertIsNone(doc["target_told"])
 
     def test_target_skips_hidden_city(self):
         c = self.window()
         c.trip.target_usd = 545
-        back = leg("back", "2027-03-09", 200, dep="15:00", arr="23:00")
+        back = leg("back", "2027-05-09", 200, dep="15:00", arr="23:00")
         back["hidden_city"] = True
-        doc = doc_with(leg("out", "2027-03-05", 270, dep="08:00", arr="14:00"), back)
+        doc = doc_with(leg("out", "2027-05-05", 270, dep="08:00", arr="14:00"), back)
         self.assertIsNone(trip.target_alert(doc, c))
         # A regular fare under target still counts when a hidden-city one is cheaper.
-        doc["searches"][trip.item_key("back", "2027-03-09", "any")].append(
-            leg("back", "2027-03-09", 260, dep="14:00", arr="22:00", airline="Avianca"))
+        doc["searches"][trip.item_key("back", "2027-05-09", "any")].append(
+            leg("back", "2027-05-09", 260, dep="14:00", arr="22:00", airline="Avianca"))
         self.assertEqual(trip.target_alert(doc, c)["total"], 530)
         c.trip.target_hidden_city = True
         self.assertEqual(trip.target_alert(doc, c)["total"], 470)
@@ -339,12 +339,12 @@ class FriendWindow(unittest.TestCase):
     def test_old_roundtrips_dropped_when_window_tightens(self):
         c = self.window()
         doc = {"searches": {}, "roundtrips": {
-            "2027-03-04|2027-03-09|1": {"out_date": "2027-03-04", "ret_date": "2027-03-09", "price": 502.0,
+            "2027-05-04|2027-05-09|1": {"out_date": "2027-05-04", "ret_date": "2027-05-09", "price": 502.0,
                                         "max_stops": 1, "airlines": ["Air Canada"], "back_after": None,
-                                        "segments": [seg("EWR", "GUA", "2027-03-04T06:55", "2027-03-04T22:00")]},
-            "2027-03-05|2027-03-09|1": {"out_date": "2027-03-05", "ret_date": "2027-03-09", "price": 530.0,
+                                        "segments": [seg("EWR", "LIS", "2027-05-04T06:55", "2027-05-04T22:00")]},
+            "2027-05-05|2027-05-09|1": {"out_date": "2027-05-05", "ret_date": "2027-05-09", "price": 530.0,
                                         "max_stops": 1, "airlines": ["JetBlue"],
-                                        "back_after": "2027-03-09T13:00", "back_by": "2027-03-09T16:30",
-                                        "segments": [seg("LGA", "GUA", "2027-03-05T07:25", "2027-03-05T14:15")]},
+                                        "back_after": "2027-05-09T13:00", "back_by": "2027-05-09T16:30",
+                                        "segments": [seg("LGA", "LIS", "2027-05-05T07:25", "2027-05-05T14:15")]},
         }}
         self.assertEqual([x["total"] for x in trip.ranked(doc, c)], [530.0])

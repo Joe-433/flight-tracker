@@ -136,59 +136,34 @@ pause:
   regular_until: "2026-11-18T00:00:00-08:00"
 
 trip:
-  # Guatemala, March 2027 (trip.py). Friend is there Fri Mar 5 3pm - Tue Mar 9
-  # 2pm; the fixed point is the Acatenango hike pickup in Antigua, Sat Mar 6
-  # 7am. Searched as two one-way legs so each can be a different airline.
-  # DEPRECATED 2026-12-15: flights booked, so this is off. `until` is in the
-  # past, so no Guatemala scans, reports or price pings run. The settings below
-  # are kept only as a template; set `until` to a future time to watch a trip.
-  until: "2026-12-15T00:00:00-05:00"
-  name: "Guatemala"
+  # Watches one specific trip as two one-way legs (trip.py). Off: `until` is
+  # unset. To watch a trip, set `until` to a future time and fill in `name`,
+  # `away`, and the dates. This repo is public, so anything here is too.
+  until: null
   home: "/m/02_286"          # New York: JFK, LGA and EWR in one search
   home_code: "NYC"           # the same, for Skiplagged and Skyscanner
   home_airports: [JFK, LGA, EWR]
-  away: "GUA"
-  # Be at GUA about when the friend is (changed 2026-12-01): land Fri Mar 5
-  # between noon and 5pm (they land 3pm), and leave Tue Mar 9 between 1pm and
-  # 4:30pm (they leave 2pm). Layovers and overnight connections are fine, so
-  # Thursday departures still count if they land Friday in the window.
-  outbound_dates: ["2027-03-04", "2027-03-05"]
-  arrive_after: "2027-03-05T12:00"
-  arrive_by: "2027-03-05T17:00"
-  return_dates: ["2027-03-09", "2027-03-09"]
-  leave_after: "2027-03-09T13:00"
-  leave_by: "2027-03-09T16:30"
-  # (2 + 3 dates) x 4 searches = 20 one-way requests a scan over 2 runners,
-  # plus 2 round-trip-ticket searches (nonstop, up to 1 stop) for each of the
-  # 6 date pairs, since a round-trip ticket is often well under two one-ways.
-  # Plus Skiplagged and Skyscanner once per direction and date (5 each).
-  # Every 6 hours, and before each report.
+  # name: "Trip"
+  # away: "XXX"                             # airport code
+  # outbound_dates: ["YYYY-MM-DD", "YYYY-MM-DD"]   # first, last
+  # return_dates: ["YYYY-MM-DD", "YYYY-MM-DD"]
+  # arrive_after / arrive_by / leave_after / leave_by: "YYYY-MM-DDTHH:MM"
   scan_every_hours: 6
-  # Reports at 8am and 6pm New York time; each one lists the 5 cheapest
-  # trips, round-trip tickets and one-way pairs ranked together on price.
   report_hours: [8, 18]
   timezone: "America/New_York"
   max_options: 5
   per_section: 3
-  # Price sources: Google Flights, Skiplagged (adds hidden-city fares and
-  # self-transfer combos Google doesn't show), and Skyscanner through
-  # AirHint's search (often the same flight cheaper via an agency). AirHint
-  # also gives each leg a buy-or-wait call (`airhint` below).
   sources: [google, skiplagged, skyscanner]
-  # Hidden-city fares off (2026-12-07): the user isn't comfortable with the risk.
   hidden_city: false         # get off at the layover; personal item only
   self_transfer: true        # separate tickets with a self-made connection
   shards: 2
   roundtrip_checks: 6        # date pairs
   drop_alert_usd: 25
-  # Ping when the cheapest trip that fits is $545 or less (asked 2026-12-01;
-  # the Fri-Tue round trip has dipped to $520-540 several times).
-  target_usd: 545
-  # Hidden-city fares don't count (turned off 2026-12-07 with hidden_city).
+  target_usd: null           # ping when a trip that fits costs this or less
   target_hidden_city: false
   airhint: true
   # A layover worth having: 7-15 hours, all of it between 6am and midnight.
   layover_min_hours: 7
   layover_max_hours: 15
   layover_day_hours: [6, 24]
-  abroad_airports: [SAL, PTY, MEX, CUN, BOG, MDE, SJO, SDQ, PUJ, SAP, YUL, YYZ]
+  abroad_airports: []        # layover airports to search for by name

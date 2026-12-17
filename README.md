@@ -534,13 +534,11 @@ hearing about twice. Hard cap of `alerts.max_per_run` (3) per sweep.
 
 ## Trip mode
 
-> **Deprecated, off since 2026-12-15.** The Guatemala flights are booked, so no
-> trip scans, reports or pings run. The regular NY-LA sweep is unaffected. To
-> watch another trip, edit `trip:` and set `trip.until` to a future time.
+> **Off by default.** The regular NY-LA sweep is unaffected. To watch a trip,
+> edit `trip:` and set `trip.until` to a future time.
 
 `trip:` in config.yaml watches one specific trip alongside the regular sweep,
-until `trip.until`. Set up 2026-11-12 for Guatemala, March 2027: out Thu/Fri
-Mar 4-5 (landing by Friday night), back Mon evening - Wed Mar 8-10.
+until `trip.until`. This repo is public, so the destination and dates are too.
 `pause.regular_until` separately pauses the regular sweep.
 
 - Each direction is searched **one way** on each date, four ways: nonstop, any

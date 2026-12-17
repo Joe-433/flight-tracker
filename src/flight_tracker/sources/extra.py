@@ -2,7 +2,7 @@
 
 Google Flights is the tracker's main source, but it misses fares:
 
-  Skiplagged  sells "hidden-city" tickets (book NYC -> GUA -> Rochester, get
+  Skiplagged  sells "hidden-city" tickets (book BOS -> EWR -> Rochester, get
               off at Newark) and self-transfer combinations of separate
               tickets (Kiwi), neither of which Google shows. Its search API
               answers a plain GET with JSON; results stream in, so it is
@@ -55,7 +55,7 @@ def _get_json(url: str, headers: Optional[Dict[str, str]] = None, timeout: float
 
 
 def _local(stamp: str) -> str:
-    """"2027-03-04T08:50:00-05:00" or "2027-03-04 08:50:00" -> "2027-03-04T08:50"."""
+    """"2027-05-04T08:50:00-05:00" or "2027-05-04 08:50:00" -> "2027-05-04T08:50"."""
     return stamp.replace(" ", "T")[:16]
 
 
