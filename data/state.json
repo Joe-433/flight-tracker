@@ -1811,24 +1811,8 @@
   },
   "last_data": "2026-12-17T09:34:37.658869+00:00",
   "last_report": "2026-12-14T14:04:41.170856+00:00",
-  "last_run": "2026-12-17T11:05:13.757788+00:00",
+  "last_run": "2026-12-17T11:46:06.414305+00:00",
   "latest": {
-    "2026-12-29|2027-01-04|BUR|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "BUR",
-      "arr_time": "21:02",
-      "dep_airport": "LGA",
-      "dep_time": "12:30",
-      "flight_no": "UA 2200 / 311",
-      "out_date": "2026-12-29",
-      "price": 765.0,
-      "ret_date": "2027-01-04",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjYtMTItMjkoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDEtMDQoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2026-12-30|2027-01-04|BUR|1": {
       "airlines": [
         "Southwest"
@@ -3176,23 +3160,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMDYoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDEtMTMoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-01-06|2027-01-13|ONT|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "18:50",
-      "dep_airport": "LGA",
-      "dep_time": "13:00",
-      "flight_no": "UA 5624 / 2430",
-      "grid_at": 342.0,
-      "out_date": "2027-01-06",
-      "price": 342.0,
-      "ret_date": "2027-01-13",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMDYoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMTMoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-01-07|2027-01-12|LAX|0": {
       "airlines": [
         "JetBlue"
@@ -3947,23 +3914,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTIoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDEtMTcoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-01-12|2027-01-18|LGB|1": {
-      "airlines": [
-        "Delta"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "16:05",
-      "dep_airport": "JFK",
-      "dep_time": "10:00",
-      "flight_no": "DL 917 / 3793",
-      "grid_at": 432.0,
-      "out_date": "2027-01-12",
-      "price": 674.0,
-      "ret_date": "2027-01-18",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTIoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDEtMTgoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-01-12|2027-01-18|SNA|1": {
       "airlines": [
         "United"
@@ -4178,23 +4128,6 @@
       "seen": "2026-12-16T04:33:57.669718+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTMoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDEtMjAoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-01-13|2027-01-20|ONT|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "21:00",
-      "dep_airport": "LGA",
-      "dep_time": "15:14",
-      "flight_no": "UA 2826 / 1542",
-      "grid_at": 342.0,
-      "out_date": "2027-01-13",
-      "price": 342.0,
-      "ret_date": "2027-01-20",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTMoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMjAoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-01-14|2027-01-19|ONT|1": {
       "airlines": [
@@ -5195,23 +5128,6 @@
       "seen": "2026-12-16T00:37:32.384732+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTkoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMjUoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-01-19|2027-01-26|ONT|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "21:00",
-      "dep_airport": "LGA",
-      "dep_time": "15:14",
-      "flight_no": "UA 2826 / 1542",
-      "grid_at": 342.0,
-      "out_date": "2027-01-19",
-      "price": 342.0,
-      "ret_date": "2027-01-26",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMTkoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDEtMjYoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-01-20|2027-01-25|LAX|0": {
       "airlines": [
@@ -6521,23 +6437,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMjcoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDItMDEoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-01-27|2027-02-01|SNA|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "11:45",
-      "dep_airport": "JFK",
-      "dep_time": "06:47",
-      "flight_no": "AA 1487 / 593",
-      "grid_at": 447.0,
-      "out_date": "2027-01-27",
-      "price": 447.0,
-      "ret_date": "2027-02-01",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMjcoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDItMDEoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-01-27|2027-02-02|BUR|1": {
       "airlines": [
         "American"
@@ -6653,23 +6552,6 @@
       "seen": "2026-12-16T13:04:36.251831+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMjcoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDItMDMoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-01-27|2027-02-03|ONT|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "18:50",
-      "dep_airport": "LGA",
-      "dep_time": "13:00",
-      "flight_no": "UA 5624 / 2430",
-      "grid_at": 342.0,
-      "out_date": "2027-01-27",
-      "price": 342.0,
-      "ret_date": "2027-02-03",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDEtMjcoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDItMDMoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-01-28|2027-02-02|LAX|0": {
       "airlines": [
@@ -7771,22 +7653,6 @@
       "seen": "2026-12-16T12:34:41.661939+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMDMoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDItMDgoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-02-03|2027-02-08|LGB|1": {
-      "airlines": [
-        "Alaska"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "20:59",
-      "dep_airport": "JFK",
-      "dep_time": "13:00",
-      "flight_no": "AS 23 / 1310",
-      "out_date": "2027-02-03",
-      "price": 665.0,
-      "ret_date": "2027-02-08",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDItMDMoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDItMDgoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-02-03|2027-02-09|BUR|1": {
       "airlines": [
@@ -14597,40 +14463,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMTUoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDMtMjEoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-03-15|2027-03-21|LAX|0": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "LAX",
-      "arr_time": "09:32",
-      "dep_airport": "JFK",
-      "dep_time": "06:00",
-      "flight_no": "AA 171",
-      "grid_at": 392.0,
-      "out_date": "2027-03-15",
-      "price": 392.0,
-      "ret_date": "2027-03-21",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 0,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMTUoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDMtMjEoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-15|2027-03-21|LAX|1": {
-      "airlines": [
-        "Delta"
-      ],
-      "arr_airport": "LAX",
-      "arr_time": "22:39",
-      "dep_airport": "LGA",
-      "dep_time": "16:49",
-      "flight_no": "DL 999 / 694",
-      "grid_at": 392.0,
-      "out_date": "2027-03-15",
-      "price": 412.0,
-      "ret_date": "2027-03-21",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMTUoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDMtMjEoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-03-15|2027-03-21|LGB|1": {
       "airlines": [
         "Alaska"
@@ -15780,22 +15612,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjUoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDMtMzEoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-03-25|2027-03-31|SNA|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "14:22",
-      "dep_airport": "LGA",
-      "dep_time": "08:30",
-      "flight_no": "AA 547 / 2861",
-      "out_date": "2027-03-25",
-      "price": 449.0,
-      "ret_date": "2027-03-31",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjUoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDMtMzEoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-03-25|2027-04-01|LAX|0": {
       "airlines": [
         "Delta"
@@ -15829,22 +15645,6 @@
       "seen": "2026-12-16T10:34:05.899622+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjUoAWoLEgkvbS8wMl8yODZyBRIDTEFYGiISCjIwMjctMDQtMDEoAWoFEgNMQVhyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-26|2027-03-31|BUR|1": {
-      "airlines": [
-        "United"
-      ],
-      "arr_airport": "BUR",
-      "arr_time": "12:54",
-      "dep_airport": "LGA",
-      "dep_time": "07:15",
-      "flight_no": "UA 2307 / 2154",
-      "out_date": "2027-03-26",
-      "price": 489.0,
-      "ret_date": "2027-03-31",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjYoAWoLEgkvbS8wMl8yODZyBRIDQlVSGiISCjIwMjctMDMtMzEoAWoFEgNCVVJyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-03-26|2027-03-31|LAX|0": {
       "airlines": [
@@ -15960,22 +15760,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjYoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDQtMDEoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-03-26|2027-04-01|SNA|1": {
-      "airlines": [
-        "Delta"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "13:15",
-      "dep_airport": "JFK",
-      "dep_time": "06:00",
-      "flight_no": "DL 2286 / 378",
-      "out_date": "2027-03-26",
-      "price": 459.0,
-      "ret_date": "2027-04-01",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjYoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDQtMDEoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-03-26|2027-04-02|BUR|1": {
       "airlines": [
         "Delta"
@@ -16058,23 +15842,6 @@
       "seen": "2026-12-16T07:04:25.360741+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjYoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDQtMDIoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-26|2027-04-02|SNA|1": {
-      "airlines": [
-        "Delta"
-      ],
-      "arr_airport": "SNA",
-      "arr_time": "13:15",
-      "dep_airport": "JFK",
-      "dep_time": "06:00",
-      "flight_no": "DL 2286 / 378",
-      "grid_at": 459.0,
-      "out_date": "2027-03-26",
-      "price": 459.0,
-      "ret_date": "2027-04-02",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjYoAWoLEgkvbS8wMl8yODZyBRIDU05BGiISCjIwMjctMDQtMDIoAWoFEgNTTkFyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-03-27|2027-04-01|BUR|1": {
       "airlines": [
@@ -16320,22 +16087,6 @@
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDQtMDIoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
-    "2027-03-28|2027-04-02|ONT|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "15:31",
-      "dep_airport": "JFK",
-      "dep_time": "10:00",
-      "flight_no": "AA 2646 / 2235",
-      "out_date": "2027-03-28",
-      "price": 537.0,
-      "ret_date": "2027-04-02",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDQtMDIoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
     "2027-03-28|2027-04-03|BUR|1": {
       "airlines": [
         "Southwest"
@@ -16368,23 +16119,6 @@
       "seen": "2026-12-16T00:06:36.714491+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDQtMDMoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-28|2027-04-03|ONT|1": {
-      "airlines": [
-        "American"
-      ],
-      "arr_airport": "ONT",
-      "arr_time": "15:31",
-      "dep_airport": "JFK",
-      "dep_time": "10:00",
-      "flight_no": "AA 2646 / 2235",
-      "grid_at": 367.0,
-      "out_date": "2027-03-28",
-      "price": 534.0,
-      "ret_date": "2027-04-03",
-      "seen": "2026-12-15T23:34:13.898453+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMjgoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDQtMDMoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-03-28|2027-04-04|BUR|1": {
       "airlines": [
@@ -181985,7 +181719,6 @@
     }
   },
   "runs": [
-    "2026-12-15T11:33:53.357158+00:00",
     "2026-12-15T12:04:11.643920+00:00",
     "2026-12-15T12:34:17.571852+00:00",
     "2026-12-15T13:04:34.554815+00:00",
@@ -182085,7 +181818,8 @@
     "2026-12-17T10:10:34.119770+00:00",
     "2026-12-17T10:41:10.256359+00:00",
     "2026-12-17T11:00:37.101266+00:00",
-    "2026-12-17T11:05:13.757788+00:00"
+    "2026-12-17T11:05:13.757788+00:00",
+    "2026-12-17T11:46:06.414305+00:00"
   ],
   "version": 3
 }
