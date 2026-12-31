@@ -1858,7 +1858,7 @@
   },
   "last_data": "2026-12-30T12:35:09.738384+00:00",
   "last_report": "2026-12-28T14:04:59.860880+00:00",
-  "last_run": "2026-12-31T16:46:21.496208+00:00",
+  "last_run": "2026-12-31T17:15:58.090253+00:00",
   "latest": {
     "2027-01-13|2027-01-20|LAX|0": {
       "airlines": [
@@ -3405,22 +3405,6 @@
       "seen": "2026-12-30T05:34:50.008655+00:00",
       "stops": 1,
       "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMTAoAWoLEgkvbS8wMl8yODZyBRIDT05UGiISCjIwMjctMDMtMTcoAWoFEgNPTlRyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
-    },
-    "2027-03-16|2027-03-22|LGB|1": {
-      "airlines": [
-        "Alaska"
-      ],
-      "arr_airport": "LGB",
-      "arr_time": "20:59",
-      "dep_airport": "JFK",
-      "dep_time": "13:00",
-      "flight_no": "AS 23 / 1514",
-      "out_date": "2027-03-16",
-      "price": 691.0,
-      "ret_date": "2027-03-22",
-      "seen": "2026-12-30T05:07:25.021772+00:00",
-      "stops": 1,
-      "url": "https://www.google.com/travel/flights/search?tfs=GiISCjIwMjctMDMtMTYoAWoLEgkvbS8wMl8yODZyBRIDTEdCGiISCjIwMjctMDMtMjIoAWoFEgNMR0JyCxIJL20vMDJfMjg2QgEBSAGYAQE=&hl=&curr=USD"
     },
     "2027-03-18|2027-03-23|LAX|0": {
       "airlines": [
@@ -104975,7 +104959,6 @@
     }
   },
   "runs": [
-    "2026-12-29T17:07:34.955587+00:00",
     "2026-12-29T17:35:04.675230+00:00",
     "2026-12-29T18:04:48.668913+00:00",
     "2026-12-29T18:35:08.913765+00:00",
@@ -105076,7 +105059,8 @@
     "2026-12-31T15:16:28.102520+00:00",
     "2026-12-31T15:46:14.487779+00:00",
     "2026-12-31T16:16:05.761000+00:00",
-    "2026-12-31T16:46:21.496208+00:00"
+    "2026-12-31T16:46:21.496208+00:00",
+    "2026-12-31T17:15:58.090253+00:00"
   ],
   "version": 3
 }
